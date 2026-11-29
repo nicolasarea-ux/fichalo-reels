@@ -1,7 +1,7 @@
 # Rutina diaria de Reels de @fichalo.app
 
 Objetivo: **5 Reels/día desde el 4/11 (09:40, 12:40, 14:40, 17:40, 20:40), uno de cada formato** (horas calculadas por `huecos.py`), sin intervención humana. Ver la sección **PRUEBA DE FORMATOS** (manda sobre lo demás).
-Esta rutina se ejecuta cada mañana y deja completos **hoy (franjas restantes), mañana y pasado mañana** (colchón por si un día falla). Lo calcula `huecos.py`. (Historial: 12/día hundió el alcance y Meta bloqueó la API el 27/10; objetivo ahora = máximas views por vídeo.)
+Desde el 29/11 (Nicks, para ahorrar créditos) esta rutina se ejecuta **una vez a la semana, los lunes a las 07:23**, y deja completos **hoy (franjas restantes) y los 8 días siguientes** (colchón de 1 día por si una semana falla). Lo calcula `huecos.py`. (Historial: 12/día hundió el alcance y Meta bloqueó la API el 27/10; objetivo ahora = máximas views por vídeo.)
 
 Datos fijos
 - **Desde el 2026-10-26 ya NO se usa Metricool** (se alcanzó el límite del plan). Metricool está agotado hasta noviembre: TODOS los Reels pendientes (incluidos 26–28/10) se movieron a `publicaciones.json` el 26/10 a las 11:35. NO programes nada en Metricool. Los publica GitHub Actions (`publicar.py`, cada 15 min) con la API oficial de Instagram.
@@ -29,7 +29,7 @@ Después de la prueba (franjas libres desde el 11/11): sigue 5/día repartidos e
 
 ## Pasos
 
-1. Para HOY, MAÑANA y PASADO MAÑANA (fechas de Madrid), solo días **≥ 2026-10-29**:
+1. Para HOY y cada uno de los 8 DÍAS SIGUIENTES (fechas de Madrid):
    `python3 huecos.py <día>` → horas libres para ese día (cuenta las fechas de cola.json).
 2. Junta todas las franjas libres. Necesitas un vídeo por franja.
 3. **Crea siempre vídeos nuevos** (no reutilices los de `estado: "reserva"`, son del formato viejo que no funcionó), en el formato que toque según la PRUEBA DE FORMATOS:
