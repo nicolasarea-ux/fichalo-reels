@@ -1129,11 +1129,11 @@
   {
    "id": "175_monigotes_bar-llevo-12-extra",
    "fecha": "2026-11-29T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Él dice 12 horas extra. Tú apuntaste 6. ¿Quién tiene razón? 🍻\nCon Fíchalo cada camarero ficha entrada y salida y las horas extra salen solas, sin discusiones.\n\n¿Te ha pasado este mes? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
    "reprogramado_de": "2026-11-28T12:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "176_voz_veterinaria-alarma-quien-se-quedo",
@@ -1177,9 +1177,12 @@
   {
    "id": "181_voz_restaurante-domingo-servilleta",
    "fecha": "2026-11-29T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "Domingo noche y tú, sumando horas en una servilleta 🍽️\nCon Fíchalo cada camarero ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿Tú dónde apuntas las horas? Sé sincero 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurante"
+   "copy": "Domingo noche y tú, sumando horas en una servilleta 🍽️\nCon Fíchalo cada camarero ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿Tú dónde apuntas las horas? Sé sincero 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurante",
+   "permalink": "https://www.instagram.com/reel/DgU9LOMh9wV/",
+   "ig_media_id": "17946714348373312",
+   "publicado_en": "2026-11-29T14:39"
   },
   {
    "id": "180_voz_cafeteria-cafetera-toda-la-noche",
