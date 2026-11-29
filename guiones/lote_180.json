@@ -1,0 +1,407 @@
+{
+ "reels": [
+  {
+   "id": "180_voz_cafeteria-cafetera-toda-la-noche",
+   "formato": "voz",
+   "nicho": "hosteleria",
+   "tema": "voz: cafetería, por la mañana la cafetera y las luces llevan toda la noche encendidas y no sabes quién cerró ni a qué hora (variante de 164 voz fisio luces toda la noche, el mejor voz de los últimos 7 días, 156 views)",
+   "copy": "La cafetera, encendida toda la noche. Y nadie sabe quién cerró ☕\nCon Fíchalo cada camarero ficha la salida desde el móvil y ves quién se fue el último y a qué hora.\n\nEtiqueta a quien cierra tu cafetería 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria",
+   "titular": "\"¿Quién cerró anoche la cafetería?\"",
+   "acento": "la cafetería",
+   "frases": [
+    {
+     "voz": "Abres la cafetería y la cafetera lleva toda la noche encendida. ¿Quién cerró anoche?",
+     "postit": "¿Quién cerró?\n¿Mikel?\n¿Ane?"
+    },
+    {
+     "voz": "En la libreta de salidas, nadie apuntó nada.",
+     "papel": [
+      "Salidas · Anoche",
+      "Mikel ...",
+      "Ane ...",
+      "Jon ..."
+     ]
+    },
+    {
+     "voz": "Con Fíchalo, cada camarero ficha la salida desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién se fue el último y a qué hora.",
+     "movil": {
+      "cab": "Cafetería · Anoche",
+      "filas": [
+       [
+        "Jon",
+        "Salió 20:10",
+        "1"
+       ],
+       [
+        "Mikel",
+        "Salió 20:45",
+        "1"
+       ],
+       [
+        "Ane",
+        "Salió 21:38",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "181_voz_restaurante-domingo-servilleta",
+   "formato": "voz",
+   "nicho": "hosteleria",
+   "tema": "voz: restaurante, domingo por la noche el dueño suma en una servilleta las horas de la semana de sus camareros (variante de 170 monigotes súper domingo sumando horas, el mejor de los últimos 7 días, 162 views, 66 % pasa de 3 s)",
+   "copy": "Domingo noche y tú, sumando horas en una servilleta 🍽️\nCon Fíchalo cada camarero ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿Tú dónde apuntas las horas? Sé sincero 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurante",
+   "titular": "Domingo noche. Y tú sumando horas",
+   "acento": "sumando horas",
+   "frases": [
+    {
+     "voz": "Domingo por la noche. Cierras el restaurante y te pones a sumar las horas de la semana.",
+     "postit": "Iker 38?\nMaren +4?\nUnai ¿41?"
+    },
+    {
+     "voz": "En una servilleta. Con tachones. Y te sale distinto cada vez.",
+     "numero": "¿163?"
+    },
+    {
+     "voz": "Con Fíchalo, cada camarero ficha desde el móvil al entrar y al salir.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves las horas de la semana de cada uno, ya sumadas.",
+     "movil": {
+      "cab": "Esta semana",
+      "filas": [
+       [
+        "Iker",
+        "38 h 15 min",
+        "1"
+       ],
+       [
+        "Maren",
+        "42 h",
+        "1"
+       ],
+       [
+        "Unai",
+        "40 h 30 min",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "182_voz_peluqueria-clienta-en-la-puerta",
+   "formato": "voz",
+   "nicho": "peluqueria",
+   "tema": "voz: peluquería, la clienta de las 10:00 espera en la puerta, son las 10:05 y sigue cerrado; no sabes quién abría hoy (variante de 174 voz gimnasio quién abre y 171 chat churrería quién abre)",
+   "copy": "10:05. La clienta de las 10:00, esperando en la puerta 💇‍♀️\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza",
+   "titular": "10:05. La clienta, en la puerta",
+   "acento": "10:05",
+   "frases": [
+    {
+     "voz": "Las diez y cinco. La clienta de las diez espera en la puerta. Y la peluquería, cerrada.",
+     "postit": "Hoy abre:\n¿Nerea?\n¿Itziar?"
+    },
+    {
+     "voz": "Llamas a una. Llamas a la otra. Ninguna lo coge.",
+     "emoji": "📞"
+    },
+    {
+     "voz": "Con Fíchalo, cada peluquera ficha al llegar desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién está trabajando ya. Y quién todavía no.",
+     "movil": {
+      "cab": "Hoy · Quién está",
+      "filas": [
+       [
+        "Itziar",
+        "Entró 09:52",
+        "1"
+       ],
+       [
+        "Nerea",
+        "Sin fichar",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "183_voz_residencia-turno-de-noche",
+   "formato": "voz",
+   "nicho": "clinica",
+   "tema": "voz: residencia de mayores, a las 22:00 cambia el turno y no sabes si ha llegado la auxiliar de noche; con Fíchalo ves quién está trabajando (variante de 158 farmacia de guardia quién está y 162 voz hotel relevo)",
+   "copy": "Las 22:00. ¿Ha llegado ya la auxiliar del turno de noche? 🌙\nCon Fíchalo cada auxiliar ficha al llegar y ves quién está trabajando en cada turno.\n\nGuárdalo si llevas turnos de noche 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #residencia #turnos",
+   "titular": "22:00. ¿Ha llegado la del turno de noche?",
+   "acento": "turno de noche",
+   "frases": [
+    {
+     "voz": "Las diez de la noche. Cambia el turno en la residencia. ¿Ha llegado ya la auxiliar de noche?",
+     "postit": "Noche hoy:\n¿Amaia?\n¿o Sonia?"
+    },
+    {
+     "voz": "La de tarde se quiere ir. Y en el cuadrante pone dos nombres.",
+     "papel": [
+      "Cuadrante · Noche",
+      "Amaia / Sonia ?",
+      "Lun ...",
+      "Mar ..."
+     ]
+    },
+    {
+     "voz": "Con Fíchalo, cada auxiliar ficha al llegar desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién está trabajando en cada turno, sin llamar a nadie.",
+     "movil": {
+      "cab": "Turno de noche",
+      "filas": [
+       [
+        "Sonia",
+        "Entró 21:54",
+        "1"
+       ],
+       [
+        "Amaia",
+        "Libra",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "184_voz_gestoria-dia-1-horas-noviembre",
+   "formato": "voz",
+   "nicho": "gestoria",
+   "tema": "voz: día 1 de mes, la gestoría pide las horas de noviembre de todos los camareros para las nóminas y el dueño solo tiene fotos de un cuadrante (vídeo que una gestoría reenviaría a sus clientes; variante de 170 sumando horas y 141 chat gestoría foto horas)",
+   "copy": "Día 1: tu gestoría te pide las horas de todo noviembre 📂\nCon Fíchalo las horas de cada persona salen ya sumadas y se las mandas en PDF o Excel.\n\nEtiqueta a tu gestor/a 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #nominas",
+   "titular": "\"Pásame las horas de noviembre\"",
+   "acento": "noviembre",
+   "frases": [
+    {
+     "voz": "Día uno. Tu gestoría te escribe: pásame las horas de noviembre de todo el equipo.",
+     "postit": "Horas nov.\nver foto 1, 2\ny la 3 borrosa"
+    },
+    {
+     "voz": "Y tú tienes fotos del cuadrante, un pósit y dos audios.",
+     "papel": [
+      "Noviembre",
+      "Ane ¿152?",
+      "Koldo +8?",
+      "Leire ..."
+     ]
+    },
+    {
+     "voz": "Con Fíchalo, cada persona ficha desde el móvil al entrar y al salir.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú le mandas las horas de noviembre en PDF o en Excel. Ya sumadas.",
+     "movil": {
+      "cab": "Noviembre · Informe",
+      "filas": [
+       [
+        "Ane",
+        "151 h 30 min",
+        "1"
+       ],
+       [
+        "Koldo",
+        "160 h",
+        "1"
+       ],
+       [
+        "Leire",
+        "148 h",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "185_voz_limpieza-cuatro-edificios-quien-esta",
+   "formato": "voz",
+   "nicho": "limpieza",
+   "tema": "voz: empresa de limpieza con cuatro edificios, a las 7:00 no sabes si cada limpiadora ha llegado a su edificio; con Fíchalo ves quién está trabajando en cada centro (varios centros; variante de 142 voz fisio dos centros quién está)",
+   "copy": "Las 7:00 y tienes cuatro edificios. ¿Ha llegado alguien a cada uno? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y ves quién está en cada centro desde tu móvil.\n\n¿Cuántos edificios llevas tú? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "titular": "7:00. Cuatro edificios. ¿Han llegado todas?",
+   "acento": "Cuatro edificios",
+   "frases": [
+    {
+     "voz": "Las siete de la mañana. Tienes cuatro edificios que limpiar. ¿Han llegado todas?",
+     "postit": "Edif. 1 ¿Rosa?\nEdif. 2 ¿Iratxe?\nEdif. 3 ...?"
+    },
+    {
+     "voz": "Y para saberlo, llamas una por una.",
+     "emoji": "📞"
+    },
+    {
+     "voz": "Con Fíchalo, cada limpiadora ficha al llegar a su edificio.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién está trabajando en cada centro. Desde tu móvil.",
+     "movil": {
+      "cab": "Ahora · Centros",
+      "filas": [
+       [
+        "Edif. 1 · Rosa",
+        "06:56",
+        "1"
+       ],
+       [
+        "Edif. 2 · Iratxe",
+        "06:58",
+        "1"
+       ],
+       [
+        "Edif. 3 · Maite",
+        "Sin fichar",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
+   "formato": "chat",
+   "nicho": "comercio",
+   "tema": "chat: viernes por la tarde, la dependienta de una frutería pregunta al dueño cuántas horas lleva esta semana y él solo tiene un pósit con huecos; con Fíchalo las horas de la semana salen ya sumadas (variante de 170 monigotes súper sumando horas, el mejor de los últimos 7 días, 6,9 s / 66 %, y de 156 chat fisio horas extra) [saltado 27/11, reutilizado 29/11 para dom 29/11: viernes → domingo noche]",
+   "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
+   "titular": "Domingo noche. Tu dependienta te escribe:",
+   "acento": "Domingo noche",
+   "contacto": "Nerea (frutería)",
+   "mensajes": [
+    {
+     "de": "el",
+     "texto": "Jefe, ¿cuántas horas llevo esta semana?",
+     "hora": "19:58"
+    },
+    {
+     "de": "el",
+     "texto": "Creo que el martes me quedé de más",
+     "hora": "19:58"
+    },
+    {
+     "de": "yo",
+     "texto": "Espera, que lo tengo apuntado",
+     "hora": "20:06"
+    },
+    {
+     "de": "yo",
+     "foto": [
+      "Nerea · semana",
+      "Lun 8h",
+      "Mar ¿9?",
+      "Mié ...",
+      "Jue 8h ¿?",
+      "Sáb ..."
+     ],
+     "hora": "20:07"
+    }
+   ],
+   "giro": {
+    "texto": "Con Fíchalo, ya están sumadas",
+    "acento": "sumadas",
+    "cab": "Nerea · Esta semana",
+    "sub": "Horas por persona",
+    "filas": [
+     [
+      "Horas",
+      "40 h 30 min",
+      "1"
+     ],
+     [
+      "Extra",
+      "1 h 30 min",
+      "1"
+     ],
+     [
+      "Días",
+      "5",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "179_chat_tienda-black-friday-apuntame-extra",
+   "formato": "chat",
+   "nicho": "comercio",
+   "tema": "chat: sábado después del Black Friday, la dependienta de una tienda de ropa escribe al dueño que ayer cerró a las 22:15 y le pide que le apunte las extra; él solo tiene un pósit con la salida de otra; con Fíchalo la salida queda fichada y las extra salen solas (variante de 166 chat bar apúntame la extra, 144 views, y 170 monigotes súper sumando horas, el mejor de los últimos 7 días) [saltado 28/11, reutilizado 29/11 para lun 30/11: sin Black Friday, foto 'Ayer · cierre']",
+   "copy": "\"Ayer cerré a las 22:15, apúntamelo\". ¿Y tú cómo lo compruebas? 🛍️\nCon Fíchalo cada dependienta ficha la salida desde el móvil y las horas extra salen ya sumadas.\n\n¿Tú cómo compruebas a qué hora cerraron? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
+   "titular": "Tu dependienta te escribe esto:",
+   "acento": "esto",
+   "contacto": "Laura (tienda)",
+   "mensajes": [
+    {
+     "de": "el",
+     "texto": "Jefe, ayer cerré yo a las 22:15",
+     "hora": "10:12"
+    },
+    {
+     "de": "el",
+     "texto": "Apúntame las horas extra, porfa",
+     "hora": "10:12"
+    },
+    {
+     "de": "yo",
+     "texto": "¿A las 22:15? Lo tenía apuntado aquí",
+     "hora": "10:20"
+    },
+    {
+     "de": "yo",
+     "foto": [
+      "Ayer · cierre",
+      "Laura 21:00?",
+      "Sara ...",
+      "¿Quién cerró?"
+     ],
+     "hora": "10:21"
+    }
+   ],
+   "giro": {
+    "texto": "Con Fíchalo, la salida queda fichada",
+    "acento": "fichada",
+    "cab": "Laura · Ayer",
+    "sub": "Horas por persona",
+    "filas": [
+     [
+      "Entrada",
+      "13:58",
+      "1"
+     ],
+     [
+      "Salida",
+      "22:15",
+      "1"
+     ],
+     [
+      "Extra",
+      "1 h 15 min",
+      "1"
+     ]
+    ]
+   }
+  }
+ ]
+}

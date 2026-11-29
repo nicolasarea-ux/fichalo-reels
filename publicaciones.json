@@ -970,21 +970,21 @@
   },
   {
    "id": "160_monigotes_peluqueria-horas-extra-viernes",
-   "fecha": "2026-11-26T20:40",
-   "estado": "saltado",
+   "fecha": "2026-11-30T17:40",
+   "estado": "pendiente",
    "formato": "monigotes",
    "copy": "\"¿Cuántas horas extra llevo este mes?\" Y tú, contando con los dedos ✂️\nCon Fíchalo las horas y las horas extra de cada peluquera salen ya sumadas.\n\nGuárdalo para cuando te lo pregunten 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #peluquerias",
-   "reprogramado_de": "2026-11-23T12:40",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "reprogramado_de": "2026-11-26T20:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "161_chat_tienda-puente-diciembre",
-   "fecha": "2026-11-26T14:40",
-   "estado": "saltado",
+   "fecha": "2026-12-01T09:40",
+   "estado": "pendiente",
    "formato": "chat",
    "copy": "Llega el puente y todas quieren el mismo día libre 📅\nCon Fíchalo las vacaciones se piden y se aprueban en la app, y ves quién lo pidió primero.\n\n¿Ya os han pedido el puente? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comercio #tiendas",
-   "reprogramado_de": "2026-11-23T14:40",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "reprogramado_de": "2026-11-26T14:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "162_voz_hotel-relevo-recepcion",
@@ -1022,12 +1022,13 @@
   },
   {
    "id": "165_monigotes_taller-mecanico-horas-extra",
-   "fecha": "2026-11-27T12:40",
-   "estado": "saltado",
+   "fecha": "2026-11-29T17:40",
+   "estado": "pendiente",
    "formato": "monigotes",
    "copy": "\"Jefe, ¿cuántas horas extra llevo este mes?\" Y tú, con la calculadora 🔧\nCon Fíchalo las horas y las horas extra de cada mecánico salen ya sumadas.\n\nGuárdalo para el día que te lo pregunten 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #talleres #tallermecanico",
    "saltado_original": "2026-11-21T12:40",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "reprogramado_de": "2026-11-27T12:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "166_chat_bar-apuntame-la-extra",
@@ -1053,12 +1054,13 @@
   },
   {
    "id": "168_monigotes_restaurante-sabado-refuerzo",
-   "fecha": "2026-11-27T20:40",
-   "estado": "saltado",
+   "fecha": "2026-12-01T17:40",
+   "estado": "pendiente",
    "formato": "monigotes",
    "copy": "Cena de empresa, 21:00, el comedor lleno. ¿Ha venido el refuerzo? 🍽️\nCon Fíchalo ves en el móvil quién ha fichado y quién está trabajando ahora mismo.\n\n¿Ya tenéis cenas de Navidad reservadas? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
    "saltado_original": "2026-11-21T20:40",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "reprogramado_de": "2026-11-27T20:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "169_voz_panaderia-horno-encendido",
@@ -1105,12 +1107,12 @@
   },
   {
    "id": "173_monigotes_estetica-cierra-olvido",
-   "fecha": "2026-11-28T20:40",
-   "estado": "saltado",
+   "fecha": "2026-12-01T12:40",
+   "estado": "pendiente",
    "formato": "monigotes",
    "copy": "Cierra el centro y se va sin fichar la salida 💅\nCon Fíchalo le llega un aviso si se olvida, y tú tienes sus horas completas.\n\nEtiqueta a quien siempre se olvida 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #estetica #centrodeestetica",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-11-25T20:40"
+   "reprogramado_de": "2026-11-28T20:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "174_voz_gimnasio-lunes-quien-abre",
@@ -1126,12 +1128,12 @@
   },
   {
    "id": "175_monigotes_bar-llevo-12-extra",
-   "fecha": "2026-11-28T12:40",
-   "estado": "saltado",
+   "fecha": "2026-11-29T09:40",
+   "estado": "pendiente",
    "formato": "monigotes",
    "copy": "Él dice 12 horas extra. Tú apuntaste 6. ¿Quién tiene razón? 🍻\nCon Fíchalo cada camarero ficha entrada y salida y las horas extra salen solas, sin discusiones.\n\n¿Te ha pasado este mes? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-11-25T12:40"
+   "reprogramado_de": "2026-11-28T12:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "176_voz_veterinaria-alarma-quien-se-quedo",
@@ -1147,27 +1149,72 @@
   },
   {
    "id": "177_monigotes_clinica-dental-fin-de-mes-sumando",
-   "fecha": "2026-11-26T12:40",
-   "estado": "saltado",
+   "fecha": "2026-11-30T09:40",
+   "estado": "pendiente",
    "formato": "monigotes",
    "copy": "Se acaba el mes y te toca sumar las horas de toda la clínica a mano 🦷\nCon Fíchalo las horas de cada higienista y auxiliar salen ya sumadas, también las extra, y las sacas en PDF o Excel.\n\n¿Quién hace las cuentas en tu clínica? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "reprogramado_de": "2026-11-26T12:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
-   "fecha": "2026-11-27T14:40",
-   "estado": "saltado",
+   "fecha": "2026-11-29T14:40",
+   "estado": "pendiente",
    "formato": "chat",
-   "copy": "Viernes, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿Cuántas veces te lo preguntan al mes? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
+   "reprogramado_de": "2026-11-27T14:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
   },
   {
    "id": "179_chat_tienda-black-friday-apuntame-extra",
-   "fecha": "2026-11-28T14:40",
-   "estado": "saltado",
+   "fecha": "2026-11-30T14:40",
+   "estado": "pendiente",
    "formato": "chat",
-   "copy": "\"Ayer cerré a las 22:15, apúntamelo\". ¿Y tú cómo lo compruebas? 🛍️\nCon Fíchalo cada dependienta ficha la salida desde el móvil y las horas extra salen ya sumadas.\n\n¿Cómo fue vuestro Black Friday? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #blackfriday",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "copy": "\"Ayer cerré a las 22:15, apúntamelo\". ¿Y tú cómo lo compruebas? 🛍️\nCon Fíchalo cada dependienta ficha la salida desde el móvil y las horas extra salen ya sumadas.\n\n¿Tú cómo compruebas a qué hora cerraron? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
+   "reprogramado_de": "2026-11-28T14:40",
+   "nota": "saltado, reutilizado por la rutina del 29/11"
+  },
+  {
+   "id": "181_voz_restaurante-domingo-servilleta",
+   "fecha": "2026-11-29T12:40",
+   "estado": "pendiente",
+   "formato": "voz",
+   "copy": "Domingo noche y tú, sumando horas en una servilleta 🍽️\nCon Fíchalo cada camarero ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿Tú dónde apuntas las horas? Sé sincero 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurante"
+  },
+  {
+   "id": "180_voz_cafeteria-cafetera-toda-la-noche",
+   "fecha": "2026-11-29T20:40",
+   "estado": "pendiente",
+   "formato": "voz",
+   "copy": "La cafetera, encendida toda la noche. Y nadie sabe quién cerró ☕\nCon Fíchalo cada camarero ficha la salida desde el móvil y ves quién se fue el último y a qué hora.\n\nEtiqueta a quien cierra tu cafetería 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria"
+  },
+  {
+   "id": "185_voz_limpieza-cuatro-edificios-quien-esta",
+   "fecha": "2026-11-30T12:40",
+   "estado": "pendiente",
+   "formato": "voz",
+   "copy": "Las 7:00 y tienes cuatro edificios. ¿Ha llegado alguien a cada uno? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y ves quién está en cada centro desde tu móvil.\n\n¿Cuántos edificios llevas tú? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+  },
+  {
+   "id": "183_voz_residencia-turno-de-noche",
+   "fecha": "2026-11-30T20:40",
+   "estado": "pendiente",
+   "formato": "voz",
+   "copy": "Las 22:00. ¿Ha llegado ya la auxiliar del turno de noche? 🌙\nCon Fíchalo cada auxiliar ficha al llegar y ves quién está trabajando en cada turno.\n\nGuárdalo si llevas turnos de noche 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #residencia #turnos"
+  },
+  {
+   "id": "184_voz_gestoria-dia-1-horas-noviembre",
+   "fecha": "2026-12-01T14:40",
+   "estado": "pendiente",
+   "formato": "voz",
+   "copy": "Día 1: tu gestoría te pide las horas de todo noviembre 📂\nCon Fíchalo las horas de cada persona salen ya sumadas y se las mandas en PDF o Excel.\n\nEtiqueta a tu gestor/a 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #nominas"
+  },
+  {
+   "id": "182_voz_peluqueria-clienta-en-la-puerta",
+   "fecha": "2026-12-01T20:40",
+   "estado": "pendiente",
+   "formato": "voz",
+   "copy": "10:05. La clienta de las 10:00, esperando en la puerta 💇‍♀️\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza"
   }
  ]
 }
