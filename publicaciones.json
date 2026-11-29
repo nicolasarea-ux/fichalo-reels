@@ -1023,12 +1023,12 @@
   {
    "id": "165_monigotes_taller-mecanico-horas-extra",
    "fecha": "2026-11-29T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "\"Jefe, ¿cuántas horas extra llevo este mes?\" Y tú, con la calculadora 🔧\nCon Fíchalo las horas y las horas extra de cada mecánico salen ya sumadas.\n\nGuárdalo para el día que te lo pregunten 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #talleres #tallermecanico",
    "saltado_original": "2026-11-21T12:40",
    "reprogramado_de": "2026-11-27T12:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "166_chat_bar-apuntame-la-extra",
@@ -1159,11 +1159,11 @@
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
    "fecha": "2026-11-29T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
    "reprogramado_de": "2026-11-27T14:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "179_chat_tienda-black-friday-apuntame-extra",
@@ -1187,9 +1187,12 @@
   {
    "id": "180_voz_cafeteria-cafetera-toda-la-noche",
    "fecha": "2026-11-29T20:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "La cafetera, encendida toda la noche. Y nadie sabe quién cerró ☕\nCon Fíchalo cada camarero ficha la salida desde el móvil y ves quién se fue el último y a qué hora.\n\nEtiqueta a quien cierra tu cafetería 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria"
+   "copy": "La cafetera, encendida toda la noche. Y nadie sabe quién cerró ☕\nCon Fíchalo cada camarero ficha la salida desde el móvil y ves quién se fue el último y a qué hora.\n\nEtiqueta a quien cierra tu cafetería 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria",
+   "permalink": "https://www.instagram.com/reel/DgVy1PovEhF/",
+   "ig_media_id": "18041042630683783",
+   "publicado_en": "2026-11-29T22:28"
   },
   {
    "id": "185_voz_limpieza-cuatro-edificios-quien-esta",
