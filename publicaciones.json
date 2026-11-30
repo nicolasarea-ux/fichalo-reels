@@ -1150,11 +1150,11 @@
   {
    "id": "177_monigotes_clinica-dental-fin-de-mes-sumando",
    "fecha": "2026-11-30T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Se acaba el mes y te toca sumar las horas de toda la clínica a mano 🦷\nCon Fíchalo las horas de cada higienista y auxiliar salen ya sumadas, también las extra, y las sacas en PDF o Excel.\n\n¿Quién hace las cuentas en tu clínica? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas",
    "reprogramado_de": "2026-11-26T12:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
@@ -1197,9 +1197,12 @@
   {
    "id": "185_voz_limpieza-cuatro-edificios-quien-esta",
    "fecha": "2026-11-30T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "Las 7:00 y tienes cuatro edificios. ¿Ha llegado alguien a cada uno? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y ves quién está en cada centro desde tu móvil.\n\n¿Cuántos edificios llevas tú? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "Las 7:00 y tienes cuatro edificios. ¿Ha llegado alguien a cada uno? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y ves quién está en cada centro desde tu móvil.\n\n¿Cuántos edificios llevas tú? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "permalink": "https://www.instagram.com/reel/DgXarHuJ_mE/",
+   "ig_media_id": "17959598256294715",
+   "publicado_en": "2026-11-30T13:35"
   },
   {
    "id": "183_voz_residencia-turno-de-noche",
