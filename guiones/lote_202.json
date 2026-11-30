@@ -1,0 +1,810 @@
+{
+ "reels": [
+  {
+   "id": "202_monigotes_hotel-inspeccion-registro",
+   "formato": "monigotes",
+   "nicho": "hosteleria",
+   "tema": "monigotes: llega Inspección de Trabajo a un hotel y pide el registro de jornada de recepción y pisos; con Fíchalo sacas el informe en PDF desde el móvil (variante de 84 clínica inspección, 131 views)",
+   "copy": "Llega Inspección al hotel y te pide el registro de jornada 🏨\nCon Fíchalo sacas el informe en PDF desde el móvil, con las horas de recepción y de pisos.\n\nGuárdalo por si te toca 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hoteles #hosteleria",
+   "titular": "Inspección en tu hotel: \"El registro, por favor\"",
+   "acento": "Inspección",
+   "escenas": [
+    {
+     "escena": "caos",
+     "voz": "Recepción de tu hotel. Llega Inspección de Trabajo y pide el registro de jornada.",
+     "postit": "Registro\n¿la carpeta?\n¿el cuaderno?",
+     "acc": [
+      "corbata"
+     ]
+    },
+    {
+     "escena": "inspeccion",
+     "voz": "Con Fíchalo, sacas el informe desde el móvil en un momento.",
+     "pide": "Registro de jornada,\npor favor",
+     "da": "Informe PDF",
+     "acc": [
+      "corbata"
+     ]
+    },
+    {
+     "escena": "feliz",
+     "voz": "Recepción, pisos y cocina. Todo registrado.",
+     "texto": "Todo en regla"
+    }
+   ]
+  },
+  {
+   "id": "203_voz_oficina-calefaccion-fin-de-semana",
+   "formato": "voz",
+   "nicho": "gestoria",
+   "tema": "voz: gestoría/oficina, el lunes la calefacción lleva todo el fin de semana encendida y no sabes quién se fue el último el viernes (variante de 164 voz fisio luces toda la noche)",
+   "copy": "Lunes. La calefacción de la oficina, encendida todo el finde 🥶\nCon Fíchalo cada persona ficha la salida desde el móvil y sabes quién se fue el último el viernes.\n\n¿Quién es el último en salir en tu oficina? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #oficina",
+   "titular": "\"¿Quién se fue el último el viernes?\"",
+   "acento": "el último",
+   "frases": [
+    {
+     "voz": "Lunes por la mañana. La calefacción de la oficina lleva todo el fin de semana encendida.",
+     "emoji": "🔥"
+    },
+    {
+     "voz": "¿Quién se fue el último el viernes? Nadie lo sabe.",
+     "postit": "¿Jon?\n¿Garazi?\n¿Mikel?"
+    },
+    {
+     "voz": "Con Fíchalo, cada persona ficha la salida desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién se fue el último y a qué hora.",
+     "movil": {
+      "cab": "Oficina · Viernes",
+      "filas": [
+       [
+        "Jon",
+        "Salió 15:02",
+        "1"
+       ],
+       [
+        "Mikel",
+        "Salió 15:20",
+        "1"
+       ],
+       [
+        "Garazi",
+        "Salió 17:46",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "204_monigotes_carniceria-domingo-sumando-horas",
+   "formato": "monigotes",
+   "nicho": "comercio",
+   "tema": "monigotes: domingo por la tarde, el dueño de una carnicería suma con la calculadora las horas de la semana de sus dependientes (variante directa de 170 monigotes súper domingo sumando horas, la mejor retención)",
+   "copy": "Domingo por la tarde y tú, sumando las horas de la semana 🥩\nCon Fíchalo cada dependiente ficha desde el móvil y las horas de la semana salen ya sumadas.\n\n¿Quién más hace cuentas los domingos? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #carniceria #comerciolocal",
+   "titular": "Domingo. Y tú sumando horas",
+   "acento": "sumando horas",
+   "escenas": [
+    {
+     "escena": "calcula",
+     "voz": "Domingo por la tarde. Y tú, sumando las horas de la semana de la carnicería.",
+     "numeros": [
+      "¿38h?",
+      "+3?",
+      "¿41?",
+      "27,5?"
+     ],
+     "acc": [
+      "delantal"
+     ]
+    },
+    {
+     "escena": "llega",
+     "voz": "Con Fíchalo, cada dependiente ficha desde el móvil al entrar y al salir.",
+     "lugar": "Carnicería Goñi",
+     "hora": "08:57",
+     "acc": [
+      "delantal"
+     ]
+    },
+    {
+     "escena": "jefe_movil",
+     "voz": "Y tú ves las horas de la semana de cada uno. Ya sumadas.",
+     "cab": "Esta semana",
+     "sub": "Horas por persona",
+     "filas": [
+      [
+       "Xabi",
+       "40 h",
+       "1"
+      ],
+      [
+       "Nerea",
+       "41 h 30 min",
+       "1"
+      ],
+      [
+       "Patxi",
+       "27 h",
+       "1"
+      ]
+     ],
+     "acc": [
+      "delantal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "205_voz_bar-puente-tres-quieren-librar",
+   "formato": "voz",
+   "nicho": "hosteleria",
+   "tema": "voz: bar, puente de diciembre, tres camareros quieren librar el mismo día y las peticiones están en un pósit en la cámara; con Fíchalo piden las vacaciones desde la app y tú las apruebas",
+   "copy": "Puente de diciembre: tres camareros, el mismo día libre 🗓️\nCon Fíchalo cada uno pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién libra en tu bar este puente? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "titular": "Puente de diciembre. Tres quieren librar el mismo día",
+   "acento": "el mismo día",
+   "frases": [
+    {
+     "voz": "Puente de diciembre. Y tres camareros quieren librar el mismo día.",
+     "postit": "Libro el 7\nLibro el 7!!\nYo el 7 tb"
+    },
+    {
+     "voz": "¿Quién lo pidió primero? El pósit no lo dice.",
+     "emoji": "🤷"
+    },
+    {
+     "voz": "Con Fíchalo, cada uno pide sus días libres desde el móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién lo pidió y cuándo. Y lo apruebas en un toque.",
+     "movil": {
+      "cab": "Vacaciones · Diciembre",
+      "filas": [
+       [
+        "Unai · 7 dic",
+        "Pidió 2/11",
+        "1"
+       ],
+       [
+        "Jone · 7 dic",
+        "Pidió 20/11",
+        ""
+       ],
+       [
+        "Iker · 7 dic",
+        "Pidió 29/11",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "206_monigotes_limpieza-puente-centro-comercial",
+   "formato": "monigotes",
+   "nicho": "limpieza",
+   "tema": "monigotes: empresa de limpieza, puente de diciembre, refuerzos en un centro comercial; el lunes nadie sabe cuántas horas hizo cada limpiadora (sumando a mano); con Fíchalo horas por persona",
+   "copy": "Puente con el centro comercial lleno. ¿Cuántas horas ha limpiado cada una? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y al salir y ves sus horas ya sumadas.\n\nGuárdalo para el cierre de diciembre 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "titular": "Puente de diciembre. ¿Cuántas horas ha hecho cada una?",
+   "acento": "cada una",
+   "escenas": [
+    {
+     "escena": "calcula",
+     "voz": "Puente de diciembre. Refuerzos en el centro comercial. ¿Cuántas horas ha hecho cada limpiadora?",
+     "numeros": [
+      "¿+6?",
+      "¿12h?",
+      "+4?",
+      "¿9?"
+     ],
+     "acc": [
+      "escoba"
+     ]
+    },
+    {
+     "escena": "llega",
+     "voz": "Con Fíchalo, cada limpiadora ficha desde el móvil al llegar.",
+     "lugar": "C. C. Arteagas",
+     "hora": "06:58",
+     "acc": [
+      "escoba"
+     ]
+    },
+    {
+     "escena": "jefe_movil",
+     "voz": "Y tú ves sus horas del puente, ya sumadas.",
+     "cab": "Puente · C. Comercial",
+     "sub": "Horas por persona",
+     "filas": [
+      [
+       "Rosa",
+       "18 h",
+       "1"
+      ],
+      [
+       "Maite",
+       "14 h",
+       "1"
+      ],
+      [
+       "Iratxe",
+       "9 h 30 min",
+       "1"
+      ]
+     ],
+     "acc": [
+      "escoba"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "207_voz_estetica-calentador-cera-toda-la-noche",
+   "formato": "voz",
+   "nicho": "peluqueria",
+   "tema": "voz: centro de estética, por la mañana el calentador de cera lleva toda la noche encendido y no sabes quién cerró (variante de 164 voz fisio luces toda la noche)",
+   "copy": "El calentador de cera, encendido toda la noche. ¿Quién cerró? 🕯️\nCon Fíchalo cada esteticista ficha la salida desde el móvil y ves quién se fue la última y a qué hora.\n\nEtiqueta a quien cierra tu centro 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #centrodeestetica #estetica",
+   "titular": "\"¿Quién cerró anoche el centro?\"",
+   "acento": "el centro",
+   "frases": [
+    {
+     "voz": "Abres el centro de estética y el calentador de cera lleva toda la noche encendido.",
+     "emoji": "🕯️"
+    },
+    {
+     "voz": "¿Quién cerró ayer? Cada una dice que salió antes.",
+     "postit": "¿Cerró Ainhoa?\n¿o Naia?"
+    },
+    {
+     "voz": "Con Fíchalo, cada esteticista ficha la salida desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién se fue la última y a qué hora.",
+     "movil": {
+      "cab": "Centro · Ayer",
+      "filas": [
+       [
+        "Naia",
+        "Salió 19:30",
+        "1"
+       ],
+       [
+        "Ainhoa",
+        "Salió 20:41",
+        "1"
+       ],
+       [
+        "Olatz",
+        "Salió 15:00",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "208_monigotes_optica-lunes-puente-quien-abre",
+   "formato": "monigotes",
+   "nicho": "comercio",
+   "tema": "monigotes: lunes del puente, óptica que abre a las 10, la dueña no sabe quién venía hoy ni si ha abierto; con Fíchalo ve quién está trabajando",
+   "copy": "Lunes de puente. ¿Ha abierto alguien la óptica? 👓\nCon Fíchalo cada persona ficha al llegar desde el móvil y tú ves quién está trabajando.\n\n¿Abrís en el puente? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #optica #comerciolocal",
+   "titular": "Lunes de puente. ¿Quién abre hoy?",
+   "acento": "¿Quién abre hoy?",
+   "escenas": [
+    {
+     "escena": "caos",
+     "voz": "Lunes de puente. La óptica abre a las diez. ¿Quién venía hoy? ¿Ha abierto alguien?",
+     "postit": "Lunes puente\n¿Irene?\n¿o Pablo?"
+    },
+    {
+     "escena": "llega",
+     "voz": "Con Fíchalo, Irene ficha desde el móvil al llegar.",
+     "lugar": "Óptica Begi",
+     "hora": "09:55"
+    },
+    {
+     "escena": "jefe_movil",
+     "voz": "Y tú lo ves desde casa. Sin llamar.",
+     "cab": "Quién está trabajando",
+     "sub": "Ahora mismo",
+     "filas": [
+      [
+       "Irene",
+       "Fichó 09:55",
+       "1"
+      ],
+      [
+       "Pablo",
+       "Libra hoy",
+       ""
+      ],
+      [
+       "Laura",
+       "Entra 16:00",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "209_voz_taller-me-quede-hasta-las-nueve",
+   "formato": "voz",
+   "nicho": "taller",
+   "tema": "voz: taller mecánico, el lunes el mecánico dice que el sábado se quedó hasta las nueve terminando un coche y tú creías que hasta las siete; sin registro es su palabra contra la tuya (variante de 152 voz bar salió a la 1:30)",
+   "copy": "\"El sábado me quedé hasta las nueve\". Tú creías que hasta las siete 🔧\nCon Fíchalo la salida queda fichada desde el móvil y nadie tiene que discutir las horas.\n\n¿Cómo lo resolvéis en tu taller? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
+   "titular": "\"Jefe, el sábado me quedé hasta las nueve\"",
+   "acento": "hasta las nueve",
+   "frases": [
+    {
+     "voz": "Tu mecánico dice que el sábado se quedó hasta las nueve terminando un coche.",
+     "postit": "Sábado\n¿hasta las 19?\n¿o las 21?"
+    },
+    {
+     "voz": "Tú creías que se fue a las siete. Y no hay nada apuntado.",
+     "emoji": "🤷"
+    },
+    {
+     "voz": "Con Fíchalo, la salida queda fichada desde el móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y los dos veis la misma hora. Sin discutir.",
+     "movil": {
+      "cab": "Gorka · Sábado",
+      "filas": [
+       [
+        "Entrada",
+        "09:02",
+        "1"
+       ],
+       [
+        "Salida",
+        "20:58",
+        "1"
+       ],
+       [
+        "Extra",
+        "3 h",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "210_chat_cafeteria-puente-ha-abierto-alguien",
+   "formato": "chat",
+   "nicho": "hosteleria",
+   "tema": "chat: lunes de puente, 8:05, la cafetería abre a las 8 y la dueña escribe al encargado si ha abierto alguien; él no lo sabe; con Fíchalo ve quién ha fichado (variante de 94 chat quién abre, el mejor chat de la prueba, y 171 churrería)",
+   "copy": "Lunes de puente, 8:05: \"¿Ha abierto alguien la cafetería?\" ☕\nCon Fíchalo cada camarero ficha al llegar y tú ves quién está trabajando sin escribir a nadie.\n\n¿Quién abre en tu cafetería en los puentes? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria",
+   "titular": "Lunes de puente, 8:05. Le escribes al encargado:",
+   "acento": "8:05",
+   "contacto": "Mikel (encargado)",
+   "mensajes": [
+    {
+     "de": "yo",
+     "texto": "Mikel, ¿ha abierto alguien la cafetería?",
+     "hora": "08:05"
+    },
+    {
+     "de": "yo",
+     "texto": "Tengo a un cliente diciéndome que está cerrado",
+     "hora": "08:05"
+    },
+    {
+     "de": "el",
+     "texto": "Ni idea, hoy libro yo",
+     "hora": "08:11"
+    },
+    {
+     "de": "el",
+     "foto": [
+      "Turnos puente",
+      "Lun: ¿Ane?",
+      "¿o Jon?",
+      "Mar: Mikel"
+     ],
+     "hora": "08:12"
+    }
+   ],
+   "giro": {
+    "texto": "Con Fíchalo, ves quién ha llegado",
+    "acento": "quién ha llegado",
+    "cab": "Quién está trabajando",
+    "sub": "Ahora mismo",
+    "filas": [
+     [
+      "Ane",
+      "Fichó 08:07",
+      "1"
+     ],
+     [
+      "Jon",
+      "Entra 14:00",
+      ""
+     ],
+     [
+      "Mikel",
+      "Libra hoy",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "id": "211_monigotes_dental-vacaciones-navidad-postit",
+   "formato": "monigotes",
+   "nicho": "clinica",
+   "tema": "monigotes: clínica dental, las vacaciones de Navidad de higienistas y auxiliares están en un pósit con tachones; con Fíchalo las piden desde la app y la dueña las aprueba (variante de 140 peluquería vacaciones Navidad)",
+   "copy": "Las vacaciones de Navidad de la clínica… en un pósit con tachones 🦷\nCon Fíchalo cada persona pide sus días desde el móvil y tú los apruebas viendo quién está cada día.\n\n¿Ya las tenéis cerradas? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas",
+   "titular": "Vacaciones de Navidad en un pósit",
+   "acento": "en un pósit",
+   "escenas": [
+    {
+     "escena": "caos",
+     "voz": "Vacaciones de Navidad en la clínica. Todo en un pósit. Y dos higienistas quieren la misma semana.",
+     "postit": "Leire 21–27\nAmaia 21–27??\nIrati 28–2",
+     "acc": [
+      "bata"
+     ]
+    },
+    {
+     "escena": "jefe_movil",
+     "voz": "Con Fíchalo, cada una pide sus días desde el móvil. Y tú los apruebas.",
+     "cab": "Vacaciones · Navidad",
+     "sub": "Peticiones",
+     "filas": [
+      [
+       "Leire · 21–27",
+       "Aprobada",
+       "1"
+      ],
+      [
+       "Irati · 28–2",
+       "Aprobada",
+       "1"
+      ],
+      [
+       "Amaia · 21–27",
+       "Pendiente",
+       ""
+      ]
+     ],
+     "acc": [
+      "bata"
+     ]
+    },
+    {
+     "escena": "feliz",
+     "voz": "Sin pósits ni sorpresas en enero.",
+     "texto": "Vacaciones claras"
+    }
+   ]
+  },
+  {
+   "id": "212_voz_fisio-navidad-misma-semana",
+   "formato": "voz",
+   "nicho": "clinica",
+   "tema": "voz: clínica de fisioterapia, dos fisios piden la misma semana de Navidad y las peticiones están en un pósit; con Fíchalo piden vacaciones desde la app y tú ves quién lo pidió antes y apruebas (variante de 140 monigotes peluquería vacaciones Navidad)",
+   "copy": "Dos fisios, la misma semana de Navidad. ¿Quién la pidió antes? 🎄\nCon Fíchalo cada uno pide sus vacaciones desde el móvil y tú las apruebas con la fecha a la vista.\n\n¿Ya tenéis cerradas las vacaciones? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #fisioterapia #clinica",
+   "titular": "Dos fisios quieren la misma semana de Navidad",
+   "acento": "la misma semana",
+   "frases": [
+    {
+     "voz": "Dos fisios quieren la misma semana de Navidad. Y las peticiones, en un pósit.",
+     "postit": "Ane: 21–27\nEider: 21–27\n¿¿??"
+    },
+    {
+     "voz": "¿Quién la pidió primero? Ninguna se acuerda igual.",
+     "emoji": "🎄"
+    },
+    {
+     "voz": "Con Fíchalo, cada una pide sus vacaciones desde el móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién la pidió antes y las apruebas en un toque.",
+     "movil": {
+      "cab": "Vacaciones · Navidad",
+      "filas": [
+       [
+        "Ane · 21–27",
+        "Pidió 3/11",
+        "1"
+       ],
+       [
+        "Eider · 21–27",
+        "Pidió 24/11",
+        ""
+       ],
+       [
+        "Mikel · 28–31",
+        "Pidió 10/11",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "213_monigotes_festivo-asador-ha-llegado-cocinero",
+   "formato": "monigotes",
+   "nicho": "hosteleria",
+   "tema": "monigotes: día festivo, asador lleno a mediodía y el dueño no sabe si ha llegado el cocinero de refuerzo; con Fíchalo ve quién está trabajando (variante de 168 restaurante refuerzo)",
+   "copy": "Festivo, asador lleno… ¿ha llegado el cocinero de refuerzo? 🔥\nCon Fíchalo cada persona ficha al llegar desde el móvil y ves quién está trabajando sin salir de sala.\n\n¿Trabajáis hoy? Os leemos 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "titular": "Festivo. Asador lleno. ¿Ha llegado el refuerzo?",
+   "acento": "el refuerzo",
+   "escenas": [
+    {
+     "escena": "caos",
+     "voz": "Festivo. El asador, lleno a mediodía. ¿Ha llegado el cocinero de refuerzo?",
+     "postit": "Refuerzo hoy:\n¿Gorka?\n¿a las 12?",
+     "acc": [
+      "delantal"
+     ]
+    },
+    {
+     "escena": "llega",
+     "voz": "Con Fíchalo, Gorka ficha desde el móvil al llegar.",
+     "lugar": "Asador Itxaso",
+     "hora": "11:52",
+     "acc": [
+      "delantal"
+     ]
+    },
+    {
+     "escena": "jefe_movil",
+     "voz": "Y tú ves quién está trabajando sin salir de la sala.",
+     "cab": "Quién está trabajando",
+     "sub": "Ahora mismo",
+     "filas": [
+      [
+       "Gorka",
+       "Fichó 11:52",
+       "1"
+      ],
+      [
+       "Ane",
+       "Fichó 11:30",
+       "1"
+      ],
+      [
+       "Josu",
+       "Fichó 10:58",
+       "1"
+      ]
+     ],
+     "acc": [
+      "delantal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "214_voz_festivo-bar-quien-esta",
+   "formato": "voz",
+   "nicho": "hosteleria",
+   "tema": "voz: día festivo, el bar abre y el dueño está en casa sin saber quién ha venido a trabajar; con Fíchalo ve quién está trabajando ahora mismo",
+   "copy": "Festivo. Tu bar abre y tú no estás. ¿Quién ha venido? 🍻\nCon Fíchalo cada camarero ficha al llegar desde el móvil y tú ves quién está trabajando, estés donde estés.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "titular": "Festivo. Tu bar abre. ¿Quién ha venido hoy?",
+   "acento": "¿Quién ha venido hoy?",
+   "frases": [
+    {
+     "voz": "Hoy es festivo. Tu bar abre, pero tú estás en casa.",
+     "emoji": "🍻"
+    },
+    {
+     "voz": "¿Habrá llegado alguien? ¿Quién estaba de turno?",
+     "postit": "Festivo:\n¿Jon?\n¿Nahia?"
+    },
+    {
+     "voz": "Con Fíchalo, cada camarero ficha al llegar desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién está trabajando ahora mismo. Desde el sofá.",
+     "movil": {
+      "cab": "Quién está trabajando",
+      "filas": [
+       [
+        "Nahia",
+        "Fichó 09:52",
+        "1"
+       ],
+       [
+        "Jon",
+        "Fichó 10:01",
+        "1"
+       ],
+       [
+        "Peio",
+        "Libra hoy",
+        ""
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "215_chat_festivo-tienda-apuntame-seis-horas",
+   "formato": "chat",
+   "nicho": "comercio",
+   "tema": "chat: día festivo, la dependienta escribe que hoy ha trabajado seis horas en la tienda y que se lo apunte; la dueña no estaba; con Fíchalo la entrada y la salida quedan fichadas (variante de 166 chat bar apúntame la extra)",
+   "copy": "Festivo: \"Hoy he hecho 6 horas, apúntamelo\" 🛍️\nCon Fíchalo cada dependienta ficha desde el móvil y sus horas quedan registradas aunque tú no estés.\n\n¿Abre tu tienda en festivo? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
+   "titular": "Festivo. Tu dependienta te escribe:",
+   "acento": "Tu dependienta",
+   "contacto": "Lucía (tienda)",
+   "mensajes": [
+    {
+     "de": "el",
+     "texto": "Hoy he hecho 6 horas en la tienda",
+     "hora": "20:35"
+    },
+    {
+     "de": "el",
+     "texto": "Apúntamelo, que es festivo",
+     "hora": "20:35"
+    },
+    {
+     "de": "yo",
+     "texto": "Vale, pero yo hoy no he ido. ¿De qué hora a qué hora?",
+     "hora": "20:50"
+    },
+    {
+     "de": "yo",
+     "foto": [
+      "Festivo 8",
+      "Lucía ¿14 a?",
+      "Sara ...",
+      "¿cierre?"
+     ],
+     "hora": "20:51"
+    }
+   ],
+   "giro": {
+    "texto": "Con Fíchalo, sus horas quedan fichadas",
+    "acento": "fichadas",
+    "cab": "Lucía · Festivo",
+    "sub": "Horas por persona",
+    "filas": [
+     [
+      "Entrada",
+      "14:00",
+      "1"
+     ],
+     [
+      "Salida",
+      "20:00",
+      "1"
+     ],
+     [
+      "Total",
+      "6 h",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "216_monigotes_restaurante-puente-sumando-extra",
+   "formato": "monigotes",
+   "nicho": "hosteleria",
+   "tema": "monigotes: martes festivo por la noche, tras el puente el dueño del restaurante suma con la calculadora las horas extra de cada camarero (variante de 170 monigotes súper sumando horas, la mejor retención)",
+   "copy": "Se acaba el puente y te toca sumar las horas extra de todos 🧮\nCon Fíchalo cada camarero ficha desde el móvil y las horas extra salen solas, sin calculadora.\n\nEtiqueta a quien hace las cuentas en tu restaurante 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "titular": "Fin del puente. Y tú sumando horas extra",
+   "acento": "sumando horas extra",
+   "escenas": [
+    {
+     "escena": "calcula",
+     "voz": "Se acaba el puente. Y tú, con la calculadora, sumando las horas extra de cada camarero.",
+     "numeros": [
+      "¿+7?",
+      "+3,5?",
+      "¿+11?",
+      "+2?"
+     ],
+     "acc": [
+      "delantal"
+     ]
+    },
+    {
+     "escena": "llega",
+     "voz": "Con Fíchalo, cada camarero ficha desde el móvil al entrar y al salir.",
+     "lugar": "Restaurante Ola",
+     "hora": "12:55",
+     "acc": [
+      "delantal"
+     ]
+    },
+    {
+     "escena": "jefe_movil",
+     "voz": "Y las horas extra de cada uno salen solas.",
+     "cab": "Puente de diciembre",
+     "sub": "Horas extra",
+     "filas": [
+      [
+       "Aitor",
+       "+9 h",
+       "1"
+      ],
+      [
+       "Nerea",
+       "+6 h 30 min",
+       "1"
+      ],
+      [
+       "Iban",
+       "+4 h",
+       "1"
+      ]
+     ],
+     "acc": [
+      "delantal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "217_voz_super-persiana-sin-bajar",
+   "formato": "voz",
+   "nicho": "comercio",
+   "tema": "voz: supermercado de barrio, por la mañana la persiana está sin bajar del todo y las luces encendidas; no sabes quién cerró ni a qué hora (variante de 164 voz fisio luces toda la noche)",
+   "copy": "La persiana del súper, a medio bajar toda la noche 😬\nCon Fíchalo cada persona ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Os ha pasado? Etiqueta a quien cierra 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal",
+   "titular": "\"¿Quién cerró anoche el súper?\"",
+   "acento": "el súper",
+   "frases": [
+    {
+     "voz": "Llegas al súper y la persiana lleva toda la noche a medio bajar. Con las luces encendidas.",
+     "emoji": "🏪"
+    },
+    {
+     "voz": "¿Quién cerró anoche? En la hoja, nadie apuntó la salida.",
+     "papel": [
+      "Salidas · Anoche",
+      "Raúl ...",
+      "Inés ...",
+      "Pilar ..."
+     ]
+    },
+    {
+     "voz": "Con Fíchalo, cada persona ficha la salida desde su móvil.",
+     "emoji": "📱"
+    },
+    {
+     "voz": "Y tú ves quién se fue el último y a qué hora.",
+     "movil": {
+      "cab": "Súper · Anoche",
+      "filas": [
+       [
+        "Pilar",
+        "Salió 21:10",
+        "1"
+       ],
+       [
+        "Inés",
+        "Salió 21:34",
+        "1"
+       ],
+       [
+        "Raúl",
+        "Salió 21:58",
+        "1"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
