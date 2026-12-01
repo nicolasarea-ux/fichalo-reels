@@ -980,11 +980,11 @@
   {
    "id": "161_chat_tienda-puente-diciembre",
    "fecha": "2026-12-01T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "Llega el puente y todas quieren el mismo día libre 📅\nCon Fíchalo las vacaciones se piden y se aprueban en la app, y ves quién lo pidió primero.\n\n¿Ya os han pedido el puente? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comercio #tiendas",
    "reprogramado_de": "2026-11-26T14:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "162_voz_hotel-relevo-recepcion",
@@ -1055,12 +1055,12 @@
   {
    "id": "168_monigotes_restaurante-sabado-refuerzo",
    "fecha": "2026-12-01T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Cena de empresa, 21:00, el comedor lleno. ¿Ha venido el refuerzo? 🍽️\nCon Fíchalo ves en el móvil quién ha fichado y quién está trabajando ahora mismo.\n\n¿Ya tenéis cenas de Navidad reservadas? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
    "saltado_original": "2026-11-21T20:40",
    "reprogramado_de": "2026-11-27T20:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "169_voz_panaderia-horno-encendido",
@@ -1108,11 +1108,11 @@
   {
    "id": "173_monigotes_estetica-cierra-olvido",
    "fecha": "2026-12-01T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Cierra el centro y se va sin fichar la salida 💅\nCon Fíchalo le llega un aviso si se olvida, y tú tienes sus horas completas.\n\nEtiqueta a quien siempre se olvida 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #estetica #centrodeestetica",
    "reprogramado_de": "2026-11-28T20:40",
-   "nota": "saltado, reutilizado por la rutina del 29/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "174_voz_gimnasio-lunes-quien-abre",
@@ -1215,16 +1215,20 @@
   {
    "id": "184_voz_gestoria-dia-1-horas-noviembre",
    "fecha": "2026-12-01T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Día 1: tu gestoría te pide las horas de todo noviembre 📂\nCon Fíchalo las horas de cada persona salen ya sumadas y se las mandas en PDF o Excel.\n\nEtiqueta a tu gestor/a 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #nominas"
+   "copy": "Día 1: tu gestoría te pide las horas de todo noviembre 📂\nCon Fíchalo las horas de cada persona salen ya sumadas y se las mandas en PDF o Excel.\n\nEtiqueta a tu gestor/a 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #nominas",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "182_voz_peluqueria-clienta-en-la-puerta",
    "fecha": "2026-12-01T20:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "10:05. La clienta de las 10:00, esperando en la puerta 💇‍♀️\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza"
+   "copy": "10:05. La clienta de las 10:00, esperando en la puerta 💇‍♀️\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza",
+   "permalink": "https://www.instagram.com/reel/Dga4sYABCnR/",
+   "ig_media_id": "18122177086972834",
+   "publicado_en": "2026-12-01T21:55"
   },
   {
    "id": "186_voz_peluqueria-calefaccion-toda-la-noche",
