@@ -1129,11 +1129,11 @@
   {
    "id": "175_monigotes_bar-llevo-12-extra",
    "fecha": "2026-12-02T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Él dice 12 horas extra. Tú apuntaste 6. ¿Quién tiene razón? 🍻\nCon Fíchalo cada camarero ficha entrada y salida y las horas extra salen solas, sin discusiones.\n\n¿Te ha pasado este mes? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
    "reprogramado_de": "2026-11-29T09:40",
-   "nota": "saltado, reutilizado por la rutina semanal del 30/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "176_voz_veterinaria-alarma-quien-se-quedo",
@@ -1233,16 +1233,20 @@
   {
    "id": "186_voz_peluqueria-calefaccion-toda-la-noche",
    "fecha": "2026-12-02T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Abres la pelu y la calefacción lleva puesta toda la noche 🔥\nCon Fíchalo cada peluquera ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Quién cierra en tu peluquería? Etiquétala 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza"
+   "copy": "Abres la pelu y la calefacción lleva puesta toda la noche 🔥\nCon Fíchalo cada peluquera ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Quién cierra en tu peluquería? Etiquétala 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "187_chat_limpieza-apuntame-sabado-portal",
    "fecha": "2026-12-02T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
-   "copy": "\"El sábado hice 3 horas en el portal 5, apúntamelas\" 🧽\nCon Fíchalo la limpiadora ficha en cada edificio y sus horas quedan registradas, sin pósits.\n\n¿Te suena? Etiqueta a tu encargada 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "\"El sábado hice 3 horas en el portal 5, apúntamelas\" 🧽\nCon Fíchalo la limpiadora ficha en cada edificio y sus horas quedan registradas, sin pósits.\n\n¿Te suena? Etiqueta a tu encargada 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "permalink": "https://www.instagram.com/reel/Dgc_M-Jurza/",
+   "ig_media_id": "18007491342041140",
+   "publicado_en": "2026-12-02T17:30"
   },
   {
    "id": "188_monigotes_gestoria-dia-2-faltan-horas",
