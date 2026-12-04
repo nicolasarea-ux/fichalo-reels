@@ -1312,23 +1312,28 @@
   {
    "id": "195_voz_bar-viernes-horas-semana",
    "fecha": "2026-12-04T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Viernes. ¿Cuántas horas lleva tu equipo esta semana? 🍺\nCon Fíchalo cada camarero ficha desde el móvil y ves las horas de la semana de cada uno, ya sumadas.\n\nGuárdalo para el próximo viernes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares"
+   "copy": "Viernes. ¿Cuántas horas lleva tu equipo esta semana? 🍺\nCon Fíchalo cada camarero ficha desde el móvil y ves las horas de la semana de cada uno, ya sumadas.\n\nGuárdalo para el próximo viernes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "196_chat_taller-apuntame-ayer-21-30",
    "fecha": "2026-12-04T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "\"Ayer me quedé hasta las 21:30, apúntamelo\". ¿Y tú cómo lo sabes? 🔧\nCon Fíchalo cada mecánico ficha la salida desde el móvil y las horas extra salen solas.\n\n¿Cómo lo hacéis en tu taller? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres"
+   "copy": "\"Ayer me quedé hasta las 21:30, apúntamelo\". ¿Y tú cómo lo sabes? 🔧\nCon Fíchalo cada mecánico ficha la salida desde el móvil y las horas extra salen solas.\n\n¿Cómo lo hacéis en tu taller? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "197_monigotes_restaurante-cena-empresa-olvido",
    "fecha": "2026-12-04T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Cena de empresa, la 1 de la mañana… y tu camarero se va sin fichar 🍽️\nFíchalo le avisa si se olvida de fichar la salida, y la hora queda bien registrada.\n\n¿Cuántas cenas de empresa tenéis este mes? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Cena de empresa, la 1 de la mañana… y tu camarero se va sin fichar 🍽️\nFíchalo le avisa si se olvida de fichar la salida, y la hora queda bien registrada.\n\n¿Cuántas cenas de empresa tenéis este mes? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "permalink": "https://www.instagram.com/reel/DgiWux3OFAe/",
+   "ig_media_id": "18119751445832956",
+   "publicado_en": "2026-12-04T19:32"
   },
   {
    "id": "198_voz_restaurante-estufas-terraza-toda-la-noche",
