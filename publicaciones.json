@@ -1294,16 +1294,20 @@
   {
    "id": "193_voz_limpieza-suplente-tres-edificios",
    "fecha": "2026-12-03T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Tu suplente ha estado en tres edificios este mes. ¿Cuántas horas en cada uno? 🧹\nCon Fíchalo ficha al llegar a cada centro y ves sus horas ya sumadas, centro por centro.\n\nGuárdalo para el cierre de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "Tu suplente ha estado en tres edificios este mes. ¿Cuántas horas en cada uno? 🧹\nCon Fíchalo ficha al llegar a cada centro y ves sus horas ya sumadas, centro por centro.\n\nGuárdalo para el cierre de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "194_monigotes_jugueteria-diciembre-sumando-horas",
    "fecha": "2026-12-04T09:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Diciembre en la juguetería: todos hacen más horas. ¿Cuántas? 🧸\nCon Fíchalo cada dependienta ficha entrada y salida y ves sus horas y sus extra ya sumadas.\n\n¿Ya estáis en plena campaña? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #jugueteria"
+   "copy": "Diciembre en la juguetería: todos hacen más horas. ¿Cuántas? 🧸\nCon Fíchalo cada dependienta ficha entrada y salida y ves sus horas y sus extra ya sumadas.\n\n¿Ya estáis en plena campaña? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #jugueteria",
+   "permalink": "https://www.instagram.com/reel/DghanxrIVvJ/",
+   "ig_media_id": "18650660617035252",
+   "publicado_en": "2026-12-04T10:47"
   },
   {
    "id": "195_voz_bar-viernes-horas-semana",
