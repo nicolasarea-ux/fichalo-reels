@@ -1356,23 +1356,28 @@
   {
    "id": "200_voz_pasteleria-encargos-navidad-horas",
    "fecha": "2026-12-05T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Diciembre en el obrador: encargos, turrones… y horas extra sin apuntar 🎂\nCon Fíchalo cada persona ficha entrada y salida y las horas extra salen ya sumadas.\n\n¿Cómo vais de encargos este año? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #pasteleria #obrador"
+   "copy": "Diciembre en el obrador: encargos, turrones… y horas extra sin apuntar 🎂\nCon Fíchalo cada persona ficha entrada y salida y las horas extra salen ya sumadas.\n\n¿Cómo vais de encargos este año? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #pasteleria #obrador",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "201_chat_super-me-fui-sin-fichar",
    "fecha": "2026-12-05T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "\"Anoche me fui sin fichar, salí a las 21:40\" 🛒\nFíchalo avisa a quien se olvida de fichar la salida, para que la hora quede bien registrada.\n\n¿Cuántas veces a la semana os pasa? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal"
+   "copy": "\"Anoche me fui sin fichar, salí a las 21:40\" 🛒\nFíchalo avisa a quien se olvida de fichar la salida, para que la hora quede bien registrada.\n\n¿Cuántas veces a la semana os pasa? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "202_monigotes_hotel-inspeccion-registro",
    "fecha": "2026-12-05T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Llega Inspección al hotel y te pide el registro de jornada 🏨\nCon Fíchalo sacas el informe en PDF desde el móvil, con las horas de recepción y de pisos.\n\nGuárdalo por si te toca 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hoteles #hosteleria"
+   "copy": "Llega Inspección al hotel y te pide el registro de jornada 🏨\nCon Fíchalo sacas el informe en PDF desde el móvil, con las horas de recepción y de pisos.\n\nGuárdalo por si te toca 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hoteles #hosteleria",
+   "permalink": "https://www.instagram.com/reel/Dgk5pViwC7C/",
+   "ig_media_id": "18392669905227915",
+   "publicado_en": "2026-12-05T19:16"
   },
   {
    "id": "203_voz_oficina-calefaccion-fin-de-semana",
