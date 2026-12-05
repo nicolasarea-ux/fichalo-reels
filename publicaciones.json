@@ -1338,9 +1338,10 @@
   {
    "id": "198_voz_restaurante-estufas-terraza-toda-la-noche",
    "fecha": "2026-12-04T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Las estufas de la terraza, encendidas toda la noche 🔥\nCon Fíchalo cada camarero ficha la salida desde el móvil y sabes quién cerró y a qué hora.\n\nEtiqueta a quien cierra la terraza 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Las estufas de la terraza, encendidas toda la noche 🔥\nCon Fíchalo cada camarero ficha la salida desde el móvil y sabes quién cerró y a qué hora.\n\nEtiqueta a quien cierra la terraza 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "199_monigotes_barberia-sabado-quien-ha-llegado",
