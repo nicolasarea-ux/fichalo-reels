@@ -1416,9 +1416,10 @@
   {
    "id": "207_voz_estetica-calentador-cera-toda-la-noche",
    "fecha": "2026-12-06T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "El calentador de cera, encendido toda la noche. ¿Quién cerró? 🕯️\nCon Fíchalo cada esteticista ficha la salida desde el móvil y ves quién se fue la última y a qué hora.\n\nEtiqueta a quien cierra tu centro 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #centrodeestetica #estetica"
+   "copy": "El calentador de cera, encendido toda la noche. ¿Quién cerró? 🕯️\nCon Fíchalo cada esteticista ficha la salida desde el móvil y ves quién se fue la última y a qué hora.\n\nEtiqueta a quien cierra tu centro 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #centrodeestetica #estetica",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "208_monigotes_optica-lunes-puente-quien-abre",
