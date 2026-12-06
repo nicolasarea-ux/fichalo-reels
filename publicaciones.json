@@ -1162,11 +1162,11 @@
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
    "fecha": "2026-12-06T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
    "reprogramado_de": "2026-11-29T14:40",
-   "nota": "saltado, reutilizado por la rutina semanal del 30/11"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "179_chat_tienda-black-friday-apuntame-extra",
@@ -1390,23 +1390,28 @@
   {
    "id": "204_monigotes_carniceria-domingo-sumando-horas",
    "fecha": "2026-12-06T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Domingo por la tarde y tú, sumando las horas de la semana 🥩\nCon Fíchalo cada dependiente ficha desde el móvil y las horas de la semana salen ya sumadas.\n\n¿Quién más hace cuentas los domingos? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #carniceria #comerciolocal"
+   "copy": "Domingo por la tarde y tú, sumando las horas de la semana 🥩\nCon Fíchalo cada dependiente ficha desde el móvil y las horas de la semana salen ya sumadas.\n\n¿Quién más hace cuentas los domingos? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #carniceria #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "205_voz_bar-puente-tres-quieren-librar",
    "fecha": "2026-12-06T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Puente de diciembre: tres camareros, el mismo día libre 🗓️\nCon Fíchalo cada uno pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién libra en tu bar este puente? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares"
+   "copy": "Puente de diciembre: tres camareros, el mismo día libre 🗓️\nCon Fíchalo cada uno pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién libra en tu bar este puente? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "206_monigotes_limpieza-puente-centro-comercial",
    "fecha": "2026-12-06T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Puente con el centro comercial lleno. ¿Cuántas horas ha limpiado cada una? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y al salir y ves sus horas ya sumadas.\n\nGuárdalo para el cierre de diciembre 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "Puente con el centro comercial lleno. ¿Cuántas horas ha limpiado cada una? 🧹\nCon Fíchalo cada limpiadora ficha al llegar y al salir y ves sus horas ya sumadas.\n\nGuárdalo para el cierre de diciembre 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "permalink": "https://www.instagram.com/reel/DgnTvGXPnic/",
+   "ig_media_id": "17870112912677534",
+   "publicado_en": "2026-12-06T17:42"
   },
   {
    "id": "207_voz_estetica-calentador-cera-toda-la-noche",
