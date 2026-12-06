@@ -1382,9 +1382,10 @@
   {
    "id": "203_voz_oficina-calefaccion-fin-de-semana",
    "fecha": "2026-12-05T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Lunes. La calefacción de la oficina, encendida todo el finde 🥶\nCon Fíchalo cada persona ficha la salida desde el móvil y sabes quién se fue el último el viernes.\n\n¿Quién es el último en salir en tu oficina? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #oficina"
+   "copy": "Lunes. La calefacción de la oficina, encendida todo el finde 🥶\nCon Fíchalo cada persona ficha la salida desde el móvil y sabes quién se fue el último el viernes.\n\n¿Quién es el último en salir en tu oficina? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #oficina",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "204_monigotes_carniceria-domingo-sumando-horas",
