@@ -1424,16 +1424,20 @@
   {
    "id": "208_monigotes_optica-lunes-puente-quien-abre",
    "fecha": "2026-12-07T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Lunes de puente. ¿Ha abierto alguien la óptica? 👓\nCon Fíchalo cada persona ficha al llegar desde el móvil y tú ves quién está trabajando.\n\n¿Abrís en el puente? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #optica #comerciolocal"
+   "copy": "Lunes de puente. ¿Ha abierto alguien la óptica? 👓\nCon Fíchalo cada persona ficha al llegar desde el móvil y tú ves quién está trabajando.\n\n¿Abrís en el puente? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #optica #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "209_voz_taller-me-quede-hasta-las-nueve",
    "fecha": "2026-12-07T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "\"El sábado me quedé hasta las nueve\". Tú creías que hasta las siete 🔧\nCon Fíchalo la salida queda fichada desde el móvil y nadie tiene que discutir las horas.\n\n¿Cómo lo resolvéis en tu taller? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres"
+   "copy": "\"El sábado me quedé hasta las nueve\". Tú creías que hasta las siete 🔧\nCon Fíchalo la salida queda fichada desde el móvil y nadie tiene que discutir las horas.\n\n¿Cómo lo resolvéis en tu taller? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
+   "permalink": "https://www.instagram.com/reel/Dgpo2pqha99/",
+   "ig_media_id": "17880492186636381",
+   "publicado_en": "2026-12-07T15:25"
   },
   {
    "id": "210_chat_cafeteria-puente-ha-abierto-alguien",
