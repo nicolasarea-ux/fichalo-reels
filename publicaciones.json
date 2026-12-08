@@ -1466,23 +1466,28 @@
   {
    "id": "213_monigotes_festivo-asador-ha-llegado-cocinero",
    "fecha": "2026-12-08T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Festivo, asador lleno… ¿ha llegado el cocinero de refuerzo? 🔥\nCon Fíchalo cada persona ficha al llegar desde el móvil y ves quién está trabajando sin salir de sala.\n\n¿Trabajáis hoy? Os leemos 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Festivo, asador lleno… ¿ha llegado el cocinero de refuerzo? 🔥\nCon Fíchalo cada persona ficha al llegar desde el móvil y ves quién está trabajando sin salir de sala.\n\n¿Trabajáis hoy? Os leemos 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "214_voz_festivo-bar-quien-esta",
    "fecha": "2026-12-08T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Festivo. Tu bar abre y tú no estás. ¿Quién ha venido? 🍻\nCon Fíchalo cada camarero ficha al llegar desde el móvil y tú ves quién está trabajando, estés donde estés.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares"
+   "copy": "Festivo. Tu bar abre y tú no estás. ¿Quién ha venido? 🍻\nCon Fíchalo cada camarero ficha al llegar desde el móvil y tú ves quién está trabajando, estés donde estés.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "215_chat_festivo-tienda-apuntame-seis-horas",
    "fecha": "2026-12-08T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
-   "copy": "Festivo: \"Hoy he hecho 6 horas, apúntamelo\" 🛍️\nCon Fíchalo cada dependienta ficha desde el móvil y sus horas quedan registradas aunque tú no estés.\n\n¿Abre tu tienda en festivo? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa"
+   "copy": "Festivo: \"Hoy he hecho 6 horas, apúntamelo\" 🛍️\nCon Fíchalo cada dependienta ficha desde el móvil y sus horas quedan registradas aunque tú no estés.\n\n¿Abre tu tienda en festivo? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
+   "permalink": "https://www.instagram.com/reel/DgsRCs6qwk0/",
+   "ig_media_id": "18084425822739311",
+   "publicado_en": "2026-12-08T15:55"
   },
   {
    "id": "216_monigotes_restaurante-puente-sumando-extra",
