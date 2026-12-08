@@ -1442,23 +1442,26 @@
   {
    "id": "210_chat_cafeteria-puente-ha-abierto-alguien",
    "fecha": "2026-12-07T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "Lunes de puente, 8:05: \"¿Ha abierto alguien la cafetería?\" ☕\nCon Fíchalo cada camarero ficha al llegar y tú ves quién está trabajando sin escribir a nadie.\n\n¿Quién abre en tu cafetería en los puentes? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria"
+   "copy": "Lunes de puente, 8:05: \"¿Ha abierto alguien la cafetería?\" ☕\nCon Fíchalo cada camarero ficha al llegar y tú ves quién está trabajando sin escribir a nadie.\n\n¿Quién abre en tu cafetería en los puentes? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #cafeteria",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "211_monigotes_dental-vacaciones-navidad-postit",
    "fecha": "2026-12-07T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Las vacaciones de Navidad de la clínica… en un pósit con tachones 🦷\nCon Fíchalo cada persona pide sus días desde el móvil y tú los apruebas viendo quién está cada día.\n\n¿Ya las tenéis cerradas? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas"
+   "copy": "Las vacaciones de Navidad de la clínica… en un pósit con tachones 🦷\nCon Fíchalo cada persona pide sus días desde el móvil y tú los apruebas viendo quién está cada día.\n\n¿Ya las tenéis cerradas? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "212_voz_fisio-navidad-misma-semana",
    "fecha": "2026-12-07T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Dos fisios, la misma semana de Navidad. ¿Quién la pidió antes? 🎄\nCon Fíchalo cada uno pide sus vacaciones desde el móvil y tú las apruebas con la fecha a la vista.\n\n¿Ya tenéis cerradas las vacaciones? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #fisioterapia #clinica"
+   "copy": "Dos fisios, la misma semana de Navidad. ¿Quién la pidió antes? 🎄\nCon Fíchalo cada uno pide sus vacaciones desde el móvil y tú las apruebas con la fecha a la vista.\n\n¿Ya tenéis cerradas las vacaciones? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #fisioterapia #clinica",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "213_monigotes_festivo-asador-ha-llegado-cocinero",
