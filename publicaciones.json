@@ -1492,16 +1492,18 @@
   {
    "id": "216_monigotes_restaurante-puente-sumando-extra",
    "fecha": "2026-12-08T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Se acaba el puente y te toca sumar las horas extra de todos 🧮\nCon Fíchalo cada camarero ficha desde el móvil y las horas extra salen solas, sin calculadora.\n\nEtiqueta a quien hace las cuentas en tu restaurante 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Se acaba el puente y te toca sumar las horas extra de todos 🧮\nCon Fíchalo cada camarero ficha desde el móvil y las horas extra salen solas, sin calculadora.\n\nEtiqueta a quien hace las cuentas en tu restaurante 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "217_voz_super-persiana-sin-bajar",
    "fecha": "2026-12-08T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "La persiana del súper, a medio bajar toda la noche 😬\nCon Fíchalo cada persona ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Os ha pasado? Etiqueta a quien cierra 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal"
+   "copy": "La persiana del súper, a medio bajar toda la noche 😬\nCon Fíchalo cada persona ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Os ha pasado? Etiqueta a quien cierra 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "218_monigotes_farmacia-horas-extra-guardias",
