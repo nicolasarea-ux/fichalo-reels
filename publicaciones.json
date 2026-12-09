@@ -1236,10 +1236,13 @@
   {
    "id": "186_voz_peluqueria-calefaccion-toda-la-noche",
    "fecha": "2026-12-09T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
    "copy": "Abres la pelu y la calefacción lleva puesta toda la noche 🔥\nCon Fíchalo cada peluquera ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Quién cierra en tu peluquería? Etiquétala 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma",
+   "permalink": "https://www.instagram.com/reel/DgumsWkh3j5/",
+   "ig_media_id": "18083002109425226",
+   "publicado_en": "2026-12-09T13:43"
   },
   {
    "id": "187_chat_limpieza-apuntame-sabado-portal",
@@ -1508,9 +1511,10 @@
   {
    "id": "218_monigotes_farmacia-horas-extra-guardias",
    "fecha": "2026-12-09T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Las guardias de diciembre y la pregunta de siempre: \"¿cuántas extra llevo?\" 💊\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Quién lleva las cuentas en tu farmacia? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #farmacia #farmacias"
+   "copy": "Las guardias de diciembre y la pregunta de siempre: \"¿cuántas extra llevo?\" 💊\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Quién lleva las cuentas en tu farmacia? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #farmacia #farmacias",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "226_voz_dental-paciente-en-la-puerta",
