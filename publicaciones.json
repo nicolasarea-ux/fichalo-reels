@@ -1171,7 +1171,7 @@
   {
    "id": "179_chat_tienda-black-friday-apuntame-extra",
    "fecha": "2026-12-09T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "\"Ayer cerré a las 22:15, apúntamelo\". ¿Y tú cómo lo compruebas? 🛍️\nCon Fíchalo cada dependienta ficha la salida desde el móvil y las horas extra salen ya sumadas.\n\n¿Tú cómo compruebas a qué hora cerraron? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
    "reprogramado_de": "2026-11-28T14:40",
@@ -1273,7 +1273,7 @@
   {
    "id": "190_monigotes_fisio-paciente-esperando-quien-llega",
    "fecha": "2026-12-09T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "9:03. Tu paciente esperando. ¿Ha llegado la fisio? 🩺\nCon Fíchalo cada fisio ficha al llegar desde el móvil y tú ves quién está trabajando en cada momento.\n\n¿Quién abre en tu clínica? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #fisioterapia #clinica",
    "nota": "más de 3 h de retraso; la rutina lo reprograma"
@@ -1519,9 +1519,10 @@
   {
    "id": "226_voz_dental-paciente-en-la-puerta",
    "fecha": "2026-12-09T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "9:05 y el paciente de las 9:00 esperando en la puerta 🦷\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Quién abre en tu clínica? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas"
+   "copy": "9:05 y el paciente de las 9:00 esperando en la puerta 🦷\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Quién abre en tu clínica? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "219_monigotes_limpieza-horas-extra-edificios",
