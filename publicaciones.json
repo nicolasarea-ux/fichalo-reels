@@ -1132,7 +1132,7 @@
   {
    "id": "175_monigotes_bar-llevo-12-extra",
    "fecha": "2026-12-10T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Él dice 12 horas extra. Tú apuntaste 6. ¿Quién tiene razón? 🍻\nCon Fíchalo cada camarero ficha entrada y salida y las horas extra salen solas, sin discusiones.\n\n¿Te ha pasado este mes? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
    "reprogramado_de": "2026-11-29T09:40",
@@ -1281,7 +1281,7 @@
   {
    "id": "191_voz_tienda-escaparate-toda-la-noche",
    "fecha": "2026-12-10T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "Las luces de la tienda, encendidas toda la noche. ¿Quién cerró? 💡\nCon Fíchalo cada dependienta ficha la salida desde el móvil y ves quién se fue la última.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
    "nota": "más de 3 h de retraso; la rutina lo reprograma"
@@ -1289,7 +1289,7 @@
   {
    "id": "192_chat_peluqueria-me-das-el-24",
    "fecha": "2026-12-10T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "\"¿Me das el 24 libre?\" Y ya te lo han pedido dos más 🎄\nCon Fíchalo cada una pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién trabaja el 24 en tu pelu? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza",
    "nota": "más de 3 h de retraso; la rutina lo reprograma"
@@ -1527,9 +1527,12 @@
   {
    "id": "219_monigotes_limpieza-horas-extra-edificios",
    "fecha": "2026-12-10T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Tres edificios al día y una pregunta difícil: \"¿cuántas extra llevo?\" 🧹\nCon Fíchalo cada limpiadora ficha en cada centro y sus horas extra salen solas.\n\nGuárdalo para el cierre de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "Tres edificios al día y una pregunta difícil: \"¿cuántas extra llevo?\" 🧹\nCon Fíchalo cada limpiadora ficha en cada centro y sus horas extra salen solas.\n\nGuárdalo para el cierre de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "permalink": "https://www.instagram.com/reel/Dgx2J7qhwTD/",
+   "ig_media_id": "17959268259315460",
+   "publicado_en": "2026-12-10T19:55"
   },
   {
    "id": "220_monigotes_panaderia-navidad-horas-extra",
