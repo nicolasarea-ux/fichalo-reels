@@ -1210,7 +1210,7 @@
   {
    "id": "183_voz_residencia-turno-de-noche",
    "fecha": "2026-12-10T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "Las 22:00. ¿Ha llegado ya la auxiliar del turno de noche? 🌙\nCon Fíchalo cada auxiliar ficha al llegar y ves quién está trabajando en cada turno.\n\nGuárdalo si llevas turnos de noche 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #residencia #turnos",
    "nota": "más de 3 h de retraso; la rutina lo reprograma"
@@ -1537,9 +1537,12 @@
   {
    "id": "220_monigotes_panaderia-navidad-horas-extra",
    "fecha": "2026-12-11T09:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Diciembre en el obrador: más horas que nunca. ¿Cuántas exactamente? 🥖\nCon Fíchalo cada persona ficha entrada y salida y ves sus horas extra ya sumadas.\n\n¿Ya habéis empezado con los encargos de Navidad? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #panaderia #comerciolocal"
+   "copy": "Diciembre en el obrador: más horas que nunca. ¿Cuántas exactamente? 🥖\nCon Fíchalo cada persona ficha entrada y salida y ves sus horas extra ya sumadas.\n\n¿Ya habéis empezado con los encargos de Navidad? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #panaderia #comerciolocal",
+   "permalink": "https://www.instagram.com/reel/DgzaVN-pmUR/",
+   "ig_media_id": "18161135824595486",
+   "publicado_en": "2026-12-11T10:31"
   },
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
