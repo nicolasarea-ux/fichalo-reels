@@ -1558,9 +1558,10 @@
   {
    "id": "227_voz_taller-cliente-espera-coche",
    "fecha": "2026-12-12T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "8:10 y un cliente con el coche en la puerta del taller 🔧\nCon Fíchalo cada mecánico ficha al llegar y tú ves quién está trabajando sin llamar a nadie.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres"
+   "copy": "8:10 y un cliente con el coche en la puerta del taller 🔧\nCon Fíchalo cada mecánico ficha al llegar y tú ves quién está trabajando sin llamar a nadie.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "228_voz_restaurante-nochevieja-tres-quieren-librar",
