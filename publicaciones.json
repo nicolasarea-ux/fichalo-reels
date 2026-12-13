@@ -1165,7 +1165,7 @@
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
    "fecha": "2026-12-13T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
    "reprogramado_de": "2026-11-29T14:40",
@@ -1396,7 +1396,7 @@
   {
    "id": "204_monigotes_carniceria-domingo-sumando-horas",
    "fecha": "2026-12-13T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Domingo por la tarde y tú, sumando las horas de la semana 🥩\nCon Fíchalo cada dependiente ficha desde el móvil y las horas de la semana salen ya sumadas.\n\n¿Quién más hace cuentas los domingos? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #carniceria #comerciolocal",
    "nota": "más de 3 h de retraso; la rutina lo reprograma"
@@ -1422,7 +1422,7 @@
   {
    "id": "207_voz_estetica-calentador-cera-toda-la-noche",
    "fecha": "2026-12-13T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "El calentador de cera, encendido toda la noche. ¿Quién cerró? 🕯️\nCon Fíchalo cada esteticista ficha la salida desde el móvil y ves quién se fue la última y a qué hora.\n\nEtiqueta a quien cierra tu centro 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #centrodeestetica #estetica",
    "nota": "más de 3 h de retraso; la rutina lo reprograma"
@@ -1566,16 +1566,18 @@
   {
    "id": "228_voz_restaurante-nochevieja-tres-quieren-librar",
    "fecha": "2026-12-13T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Nochevieja: tres camareros, el mismo día libre 🥂\nCon Fíchalo cada uno pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién libra en tu restaurante el 31? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Nochevieja: tres camareros, el mismo día libre 🥂\nCon Fíchalo cada uno pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién libra en tu restaurante el 31? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "222_monigotes_reformas-cuadrilla-semana",
    "fecha": "2026-12-13T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Domingo y tú, sumando las horas de la cuadrilla en tres obras 🔨\nCon Fíchalo cada uno ficha desde el móvil al llegar a la obra y las horas de la semana salen solas.\n\n¿Cómo apuntáis las horas en obra? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #reformas #construccion"
+   "copy": "Domingo y tú, sumando las horas de la cuadrilla en tres obras 🔨\nCon Fíchalo cada uno ficha desde el móvil al llegar a la obra y las horas de la semana salen solas.\n\n¿Cómo apuntáis las horas en obra? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #reformas #construccion",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "223_monigotes_gestoria-horas-en-foto-borrosa",
