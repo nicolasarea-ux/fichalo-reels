@@ -1504,18 +1504,22 @@
   {
    "id": "239_voz_panaderia-el-domingo-entre-a-las-cuatro",
    "fecha": "2026-12-17T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "¿A las 4 o a las 6? En el obrador nadie lo apuntó 🥖\nCon Fíchalo la entrada queda fichada desde el móvil y se acaban las discusiones.\n\n¿Te suena? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #panaderia #obrador"
+   "copy": "¿A las 4 o a las 6? En el obrador nadie lo apuntó 🥖\nCon Fíchalo la entrada queda fichada desde el móvil y se acaban las discusiones.\n\n¿Te suena? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #panaderia #obrador",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "179_chat_tienda-black-friday-apuntame-extra",
    "fecha": "2026-12-17T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
    "copy": "\"Ayer cerré a las 22:15, apúntamelo\". ¿Y tú cómo lo compruebas? 🛍️\nCon Fíchalo cada dependienta ficha la salida desde el móvil y las horas extra salen ya sumadas.\n\n¿Tú cómo compruebas a qué hora cerraron? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
    "reprogramado_de": "2026-12-09T14:40",
-   "nota": "más de 3 h de retraso; la rutina lo reprograma"
+   "nota": "más de 3 h de retraso; la rutina lo reprograma",
+   "permalink": "https://www.instagram.com/reel/DhDfYMThOw5/",
+   "ig_media_id": "18114180362574676",
+   "publicado_en": "2026-12-17T16:23"
   },
   {
    "id": "168_monigotes_restaurante-sabado-refuerzo",
