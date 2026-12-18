@@ -1576,18 +1576,22 @@
   {
    "id": "234_monigotes_gimnasio-cuantas-extra-llevo",
    "fecha": "2026-12-18T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Clases a primera hora, cierres tarde… y la pregunta: \"¿cuántas extra llevo?\" 🏋️\nCon Fíchalo cada monitor ficha desde el móvil y las horas extra salen solas.\n\nGuárdalo para fin de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gimnasio #gimnasios"
+   "copy": "Clases a primera hora, cierres tarde… y la pregunta: \"¿cuántas extra llevo?\" 🏋️\nCon Fíchalo cada monitor ficha desde el móvil y las horas extra salen solas.\n\nGuárdalo para fin de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gimnasio #gimnasios",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "200_voz_pasteleria-encargos-navidad-horas",
    "fecha": "2026-12-18T20:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
    "copy": "Diciembre en el obrador: encargos, turrones… y horas extra sin apuntar 🎂\nCon Fíchalo cada persona ficha entrada y salida y las horas extra salen ya sumadas.\n\n¿Cómo vais de encargos este año? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #pasteleria #obrador",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-12-12T12:40"
+   "reprogramado_de": "2026-12-12T12:40",
+   "permalink": "https://www.instagram.com/reel/DhGjSCCOiux/",
+   "ig_media_id": "18124709746956155",
+   "publicado_en": "2026-12-18T20:55"
   },
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
