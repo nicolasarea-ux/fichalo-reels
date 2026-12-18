@@ -1546,7 +1546,7 @@
   {
    "id": "175_monigotes_bar-llevo-12-extra",
    "fecha": "2026-12-18T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Él dice 12 horas extra. Tú apuntaste 6. ¿Quién tiene razón? 🍻\nCon Fíchalo cada camarero ficha entrada y salida y las horas extra salen solas, sin discusiones.\n\n¿Te ha pasado este mes? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
    "reprogramado_de": "2026-12-10T09:40",
@@ -1555,7 +1555,7 @@
   {
    "id": "195_voz_bar-viernes-horas-semana",
    "fecha": "2026-12-18T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "Viernes. ¿Cuántas horas lleva tu equipo esta semana? 🍺\nCon Fíchalo cada camarero ficha desde el móvil y ves las horas de la semana de cada uno, ya sumadas.\n\nGuárdalo para el próximo viernes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
@@ -1564,11 +1564,14 @@
   {
    "id": "196_chat_taller-apuntame-ayer-21-30",
    "fecha": "2026-12-18T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
    "copy": "\"Ayer me quedé hasta las 21:30, apúntamelo\". ¿Y tú cómo lo sabes? 🔧\nCon Fíchalo cada mecánico ficha la salida desde el móvil y las horas extra salen solas.\n\n¿Cómo lo hacéis en tu taller? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-12-11T14:40"
+   "reprogramado_de": "2026-12-11T14:40",
+   "permalink": "https://www.instagram.com/reel/DhGD4ILBEQQ/",
+   "ig_media_id": "18121708682102102",
+   "publicado_en": "2026-12-18T16:20"
   },
   {
    "id": "234_monigotes_gimnasio-cuantas-extra-llevo",
