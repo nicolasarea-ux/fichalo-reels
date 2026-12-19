@@ -1596,7 +1596,7 @@
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
    "fecha": "2026-12-19T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Siete de la mañana, fin del turno de noche… y se va sin fichar 🏨\nCon Fíchalo le llega un aviso si se olvida de fichar y tú tienes sus horas completas.\n\nEtiqueta a quien hace las noches 🌙\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hoteles #hosteleria",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
@@ -1605,11 +1605,14 @@
   {
    "id": "191_voz_tienda-escaparate-toda-la-noche",
    "fecha": "2026-12-19T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
    "copy": "Las luces de la tienda, encendidas toda la noche. ¿Quién cerró? 💡\nCon Fíchalo cada dependienta ficha la salida desde el móvil y ves quién se fue la última.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #tiendaderopa",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-12-10T12:40"
+   "reprogramado_de": "2026-12-10T12:40",
+   "permalink": "https://www.instagram.com/reel/DhIdg_yhW05/",
+   "ig_media_id": "17910370518603661",
+   "publicado_en": "2026-12-19T14:43"
   },
   {
    "id": "201_chat_super-me-fui-sin-fichar",
