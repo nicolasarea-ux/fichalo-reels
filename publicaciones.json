@@ -1646,7 +1646,7 @@
   {
    "id": "204_monigotes_carniceria-domingo-sumando-horas",
    "fecha": "2026-12-20T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Domingo por la tarde y tú, sumando las horas de la semana 🥩\nCon Fíchalo cada dependiente ficha desde el móvil y las horas de la semana salen ya sumadas.\n\n¿Quién más hace cuentas los domingos? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #carniceria #comerciolocal",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
@@ -1655,11 +1655,14 @@
   {
    "id": "217_voz_super-persiana-sin-bajar",
    "fecha": "2026-12-20T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
    "copy": "La persiana del súper, a medio bajar toda la noche 😬\nCon Fíchalo cada persona ficha la salida desde el móvil y ves quién cerró y a qué hora.\n\n¿Os ha pasado? Etiqueta a quien cierra 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-12-08T20:40"
+   "reprogramado_de": "2026-12-08T20:40",
+   "permalink": "https://www.instagram.com/reel/DhLFGN5ulCJ/",
+   "ig_media_id": "18138986848663972",
+   "publicado_en": "2026-12-20T15:07"
   },
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
