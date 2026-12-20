@@ -1667,7 +1667,7 @@
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
    "fecha": "2026-12-20T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
    "reprogramado_de": "2026-12-13T14:40",
@@ -1676,11 +1676,14 @@
   {
    "id": "222_monigotes_reformas-cuadrilla-semana",
    "fecha": "2026-12-20T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
    "copy": "Domingo y tú, sumando las horas de la cuadrilla en tres obras 🔨\nCon Fíchalo cada uno ficha desde el móvil al llegar a la obra y las horas de la semana salen solas.\n\n¿Cómo apuntáis las horas en obra? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #reformas #construccion",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
-   "reprogramado_de": "2026-12-13T17:40"
+   "reprogramado_de": "2026-12-13T17:40",
+   "permalink": "https://www.instagram.com/reel/DhLh_-ogTES/",
+   "ig_media_id": "18491564962113011",
+   "publicado_en": "2026-12-20T19:20"
   },
   {
    "id": "207_voz_estetica-calentador-cera-toda-la-noche",
