@@ -1568,7 +1568,7 @@
   {
    "id": "227_voz_taller-cliente-espera-coche",
    "fecha": "2026-12-22T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "8:10 y un cliente con el coche en la puerta del taller 🔧\nCon Fíchalo cada mecánico ficha al llegar y tú ves quién está trabajando sin llamar a nadie.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
    "nota": "más de 3 h de retraso; la rutina lo reprograma",
@@ -1577,16 +1577,20 @@
   {
    "id": "243_chat_reformas-quien-esta-en-la-obra",
    "fecha": "2026-12-22T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "El cliente pregunta quién está en su obra y tú… no lo sabes 🔨\nCon Fíchalo cada uno ficha desde el móvil al llegar y ves quién está trabajando en cada obra.\n\n¿Cuántas obras lleváis a la vez? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #reformas #construccion"
+   "copy": "El cliente pregunta quién está en su obra y tú… no lo sabes 🔨\nCon Fíchalo cada uno ficha desde el móvil al llegar y ves quién está trabajando en cada obra.\n\n¿Cuántas obras lleváis a la vez? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #reformas #construccion",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "238_monigotes_veterinaria-urgencias-extra",
    "fecha": "2026-12-22T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Una urgencia a las 20:30 y otra hora más que nadie apunta 🐾\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Cómo lleváis las urgencias en tu clínica? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #veterinaria #veterinarios"
+   "copy": "Una urgencia a las 20:30 y otra hora más que nadie apunta 🐾\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Cómo lleváis las urgencias en tu clínica? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #veterinaria #veterinarios",
+   "permalink": "https://www.instagram.com/reel/DhQnyMeBL41/",
+   "ig_media_id": "18022618475748180",
+   "publicado_en": "2026-12-22T18:46"
   },
   {
    "id": "241_voz_restaurante-cena-empresa-sali-a-las-dos",
