@@ -1615,25 +1615,30 @@
   {
    "id": "229_voz_farmacia-cola-en-la-puerta",
    "fecha": "2026-12-23T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "9:05, cola en la puerta y la persiana bajada 💊\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién está trabajando.\n\nGuárdalo si tienes varios turnos 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #farmacia #farmacias"
+   "copy": "9:05, cola en la puerta y la persiana bajada 💊\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién está trabajando.\n\nGuárdalo si tienes varios turnos 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #farmacia #farmacias",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "232_chat_gestoria-horas-antes-vacaciones",
    "fecha": "2026-12-23T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "Antes de vacaciones, tu gestora te pide las horas… y tú le mandas un pósit 📂\nCon Fíchalo sacas las horas de cada persona en PDF o Excel y se las mandas en un momento.\n\nEtiqueta a tu gestor/a 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #nominas"
+   "copy": "Antes de vacaciones, tu gestora te pide las horas… y tú le mandas un pósit 📂\nCon Fíchalo sacas las horas de cada persona en PDF o Excel y se las mandas en un momento.\n\nEtiqueta a tu gestor/a 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #nominas",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "168_monigotes_restaurante-sabado-refuerzo",
    "fecha": "2026-12-23T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
    "copy": "Cena de empresa, 21:00, el comedor lleno. ¿Ha venido el refuerzo? 🍽️\nCon Fíchalo ves en el móvil quién ha fichado y quién está trabajando ahora mismo.\n\n¿Ya tenéis cenas de Navidad reservadas? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
    "saltado_original": "2026-11-21T20:40",
-   "reprogramado_de": "2026-12-11T17:40"
+   "reprogramado_de": "2026-12-11T17:40",
+   "permalink": "https://www.instagram.com/reel/DhTFvM8qajm/",
+   "ig_media_id": "17877336084646950",
+   "publicado_en": "2026-12-23T17:46"
   },
   {
    "id": "244_voz_fruteria-manana-24-dos-creen-que-libran",
