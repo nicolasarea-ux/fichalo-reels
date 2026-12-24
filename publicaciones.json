@@ -1653,24 +1653,29 @@
   {
    "id": "245_monigotes_pescaderia-nochebuena-refuerzo",
    "fecha": "2026-12-24T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "24 de diciembre, 9:00 y la cola ya da la vuelta a la esquina 🦐\nCon Fíchalo ves desde el móvil quién ha fichado, sin soltar el mostrador.\n\n¿Hasta qué hora abrís hoy? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #pescaderia #comerciolocal"
+   "copy": "24 de diciembre, 9:00 y la cola ya da la vuelta a la esquina 🦐\nCon Fíchalo ves desde el móvil quién ha fichado, sin soltar el mostrador.\n\n¿Hasta qué hora abrís hoy? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #pescaderia #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "239_voz_panaderia-el-domingo-entre-a-las-cuatro",
    "fecha": "2026-12-24T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "¿A las 4 o a las 6? En el obrador nadie lo apuntó 🥖\nCon Fíchalo la entrada queda fichada desde el móvil y se acaban las discusiones.\n\n¿Te suena? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #panaderia #obrador"
+   "copy": "¿A las 4 o a las 6? En el obrador nadie lo apuntó 🥖\nCon Fíchalo la entrada queda fichada desde el móvil y se acaban las discusiones.\n\n¿Te suena? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #panaderia #obrador",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "201_chat_super-me-fui-sin-fichar",
    "fecha": "2026-12-24T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
    "copy": "\"Anoche me fui sin fichar, salí a las 21:40\" 🛒\nFíchalo avisa a quien se olvida de fichar la salida, para que la hora quede bien registrada.\n\n¿Cuántas veces a la semana os pasa? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #supermercado #comerciolocal",
-   "reprogramado_de": "2026-12-12T14:40"
+   "reprogramado_de": "2026-12-12T14:40",
+   "permalink": "https://www.instagram.com/reel/DhVhiAwgHHA/",
+   "ig_media_id": "18113208551202162",
+   "publicado_en": "2026-12-24T16:28"
   },
   {
    "id": "175_monigotes_bar-llevo-12-extra",
