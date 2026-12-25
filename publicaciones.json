@@ -1699,23 +1699,28 @@
   {
    "id": "213_monigotes_festivo-asador-ha-llegado-cocinero",
    "fecha": "2026-12-25T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
-   "copy": "Festivo, asador lleno… ¿ha llegado el cocinero de refuerzo? 🔥\nCon Fíchalo cada persona ficha al llegar desde el móvil y ves quién está trabajando sin salir de sala.\n\n¿Trabajáis hoy? Os leemos 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Festivo, asador lleno… ¿ha llegado el cocinero de refuerzo? 🔥\nCon Fíchalo cada persona ficha al llegar desde el móvil y ves quién está trabajando sin salir de sala.\n\n¿Trabajáis hoy? Os leemos 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "214_voz_festivo-bar-quien-esta",
    "fecha": "2026-12-25T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Festivo. Tu bar abre y tú no estás. ¿Quién ha venido? 🍻\nCon Fíchalo cada camarero ficha al llegar desde el móvil y tú ves quién está trabajando, estés donde estés.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares"
+   "copy": "Festivo. Tu bar abre y tú no estás. ¿Quién ha venido? 🍻\nCon Fíchalo cada camarero ficha al llegar desde el móvil y tú ves quién está trabajando, estés donde estés.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "247_chat_residencia-navidad-quien-ha-llegado",
    "fecha": "2026-12-25T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
-   "copy": "Día de Navidad y tú preguntando quién ha llegado al turno de tarde 🎅\nCon Fíchalo cada auxiliar ficha desde el móvil y ves quién está trabajando ahora mismo.\n\nUn aplauso para quien trabaja hoy 👏 ¿A quién etiquetas?\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #residencia #turnos"
+   "copy": "Día de Navidad y tú preguntando quién ha llegado al turno de tarde 🎅\nCon Fíchalo cada auxiliar ficha desde el móvil y ves quién está trabajando ahora mismo.\n\nUn aplauso para quien trabaja hoy 👏 ¿A quién etiquetas?\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #residencia #turnos",
+   "permalink": "https://www.instagram.com/reel/DhYC3K8yTY9/",
+   "ig_media_id": "17960034168037805",
+   "publicado_en": "2026-12-25T15:58"
   },
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
