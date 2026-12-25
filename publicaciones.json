@@ -1725,17 +1725,21 @@
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
    "fecha": "2026-12-25T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Siete de la mañana, fin del turno de noche… y se va sin fichar 🏨\nCon Fíchalo le llega un aviso si se olvida de fichar y tú tienes sus horas completas.\n\nEtiqueta a quien hace las noches 🌙\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hoteles #hosteleria",
-   "reprogramado_de": "2026-12-12T09:40"
+   "reprogramado_de": "2026-12-12T09:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "248_voz_asador-navidad-entre-a-las-once",
    "fecha": "2026-12-25T20:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "Comida de Navidad: ¿a qué hora entró cada uno a montar mesas? 🍽️\nCon Fíchalo la entrada queda fichada desde el móvil y los dos veis la misma hora.\n\nSi hoy has trabajado, déjanos un 🙋 en comentarios\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes"
+   "copy": "Comida de Navidad: ¿a qué hora entró cada uno a montar mesas? 🍽️\nCon Fíchalo la entrada queda fichada desde el móvil y los dos veis la misma hora.\n\nSi hoy has trabajado, déjanos un 🙋 en comentarios\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
+   "permalink": "https://www.instagram.com/reel/DhYoC3bzTWw/",
+   "ig_media_id": "18120173939030050",
+   "publicado_en": "2026-12-25T21:23"
   },
   {
    "id": "234_monigotes_gimnasio-cuantas-extra-llevo",
