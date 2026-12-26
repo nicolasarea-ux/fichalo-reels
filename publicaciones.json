@@ -1762,17 +1762,21 @@
   {
    "id": "231_chat_bar-ha-cerrado-alguien",
    "fecha": "2026-12-26T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "00:40: \"¿Ha cerrado alguien el bar?\" 🍺\nCon Fíchalo cada camarero ficha la salida desde el móvil y tú ves quién cerró y a qué hora.\n\n¿Quién cierra en tu bar? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares"
+   "copy": "00:40: \"¿Ha cerrado alguien el bar?\" 🍺\nCon Fíchalo cada camarero ficha la salida desde el móvil y tú ves quién cerró y a qué hora.\n\n¿Quién cierra en tu bar? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "173_monigotes_estetica-cierra-olvido",
    "fecha": "2026-12-26T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
    "copy": "Cierra el centro y se va sin fichar la salida 💅\nCon Fíchalo le llega un aviso si se olvida, y tú tienes sus horas completas.\n\nEtiqueta a quien siempre se olvida 👀\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #estetica #centrodeestetica",
-   "reprogramado_de": "2026-11-28T20:40"
+   "reprogramado_de": "2026-11-28T20:40",
+   "permalink": "https://www.instagram.com/reel/Dha_Bw9hzS4/",
+   "ig_media_id": "17995348536064909",
+   "publicado_en": "2026-12-26T19:22"
   },
   {
    "id": "250_voz_bar-copas-el-viernes-cerre-a-las-cuatro",
