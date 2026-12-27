@@ -1791,25 +1791,30 @@
   {
    "id": "204_monigotes_carniceria-domingo-sumando-horas",
    "fecha": "2026-12-27T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Domingo por la tarde y tú, sumando las horas de la semana 🥩\nCon Fíchalo cada dependiente ficha desde el móvil y las horas de la semana salen ya sumadas.\n\n¿Quién más hace cuentas los domingos? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #carniceria #comerciolocal",
-   "reprogramado_de": "2026-12-13T09:40"
+   "reprogramado_de": "2026-12-13T09:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "251_voz_lavanderia-domingo-libreta-del-mes",
    "fecha": "2026-12-27T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Domingo de sofá… con la libreta de horas y una calculadora 📒\nCon Fíchalo las horas del mes salen sumadas por persona y las sacas en PDF o Excel.\n\nGuárdalo para el día 31 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #lavanderia #comerciolocal"
+   "copy": "Domingo de sofá… con la libreta de horas y una calculadora 📒\nCon Fíchalo las horas del mes salen sumadas por persona y las sacas en PDF o Excel.\n\nGuárdalo para el día 31 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #lavanderia #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "178_chat_fruteria-viernes-cuantas-horas-llevo",
    "fecha": "2026-12-27T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
    "copy": "Domingo, 19:58: \"¿Cuántas horas llevo esta semana?\" Y tú con un pósit a medias 🍊\nCon Fíchalo cada persona ficha entrada y salida y las horas de la semana salen ya sumadas, extras incluidas.\n\n¿A ti también te lo preguntan en domingo? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #comerciolocal #fruteria",
-   "reprogramado_de": "2026-12-13T14:40"
+   "reprogramado_de": "2026-12-13T14:40",
+   "permalink": "https://www.instagram.com/reel/DhdLR2FtoZG/",
+   "ig_media_id": "17881333200582406",
+   "publicado_en": "2026-12-27T15:47"
   },
   {
    "id": "252_monigotes_cafeteria-el-domingo-abri-a-las-siete",
