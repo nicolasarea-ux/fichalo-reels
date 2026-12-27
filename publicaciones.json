@@ -1829,9 +1829,10 @@
   {
    "id": "253_voz_limpieza-lunes-esta-de-vacaciones",
    "fecha": "2026-12-27T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Domingo, 21:00. Te acuerdas de que mañana Rosa no está 😅\nCon Fíchalo las vacaciones se piden y se aprueban en la app, y ves quién falta cada día.\n\n¿Dónde apuntáis las vacaciones? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "Domingo, 21:00. Te acuerdas de que mañana Rosa no está 😅\nCon Fíchalo las vacaciones se piden y se aprueban en la app, y ves quién falta cada día.\n\n¿Dónde apuntáis las vacaciones? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "177_monigotes_clinica-dental-fin-de-mes-sumando",
