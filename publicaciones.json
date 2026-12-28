@@ -1721,31 +1721,37 @@
   {
    "id": "203_voz_oficina-calefaccion-fin-de-semana",
    "fecha": "2026-12-28T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Lunes. La calefacción de la oficina, encendida todo el finde 🥶\nCon Fíchalo cada persona ficha la salida desde el móvil y sabes quién se fue el último el viernes.\n\n¿Quién es el último en salir en tu oficina? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #oficina"
+   "copy": "Lunes. La calefacción de la oficina, encendida todo el finde 🥶\nCon Fíchalo cada persona ficha la salida desde el móvil y sabes quién se fue el último el viernes.\n\n¿Quién es el último en salir en tu oficina? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gestoria #oficina",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "254_chat_jugueteria-cuantas-extra-en-navidad",
    "fecha": "2026-12-28T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "\"¿Cuántas extra llevo este mes?\" Y tú buscando el pósit 🧸\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Cómo apuntáis las extra en campaña? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #jugueteria #comerciolocal"
+   "copy": "\"¿Cuántas extra llevo este mes?\" Y tú buscando el pósit 🧸\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Cómo apuntáis las extra en campaña? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #jugueteria #comerciolocal",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "190_monigotes_fisio-paciente-esperando-quien-llega",
    "fecha": "2026-12-28T17:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "9:03. Tu paciente esperando. ¿Ha llegado la fisio? 🩺\nCon Fíchalo cada fisio ficha al llegar desde el móvil y tú ves quién está trabajando en cada momento.\n\n¿Quién abre en tu clínica? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #fisioterapia #clinica",
-   "reprogramado_de": "2026-12-09T17:40"
+   "reprogramado_de": "2026-12-09T17:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "230_voz_limpieza-cliente-oficina-sin-limpiar",
    "fecha": "2026-12-28T20:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
-   "copy": "8:30: \"La oficina está sin limpiar\". ¿Fue alguien anoche? 🧹\nCon Fíchalo cada limpiadora ficha en cada centro y tú ves quién estuvo y a qué hora.\n\nEtiqueta a tu encargada 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "8:30: \"La oficina está sin limpiar\". ¿Fue alguien anoche? 🧹\nCon Fíchalo cada limpiadora ficha en cada centro y tú ves quién estuvo y a qué hora.\n\nEtiqueta a tu encargada 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "permalink": "https://www.instagram.com/reel/Dhgbq4uSK6M/",
+   "ig_media_id": "18480937015140919",
+   "publicado_en": "2026-12-28T22:08"
   },
   {
    "id": "255_monigotes_restaurante-fin-de-ano-sumando-extra",
