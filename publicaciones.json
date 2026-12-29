@@ -1766,24 +1766,29 @@
   {
    "id": "193_voz_limpieza-suplente-tres-edificios",
    "fecha": "2026-12-29T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Tu suplente ha estado en tres edificios este mes. ¿Cuántas horas en cada uno? 🧹\nCon Fíchalo ficha al llegar a cada centro y ves sus horas ya sumadas, centro por centro.\n\nGuárdalo para el cierre de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza"
+   "copy": "Tu suplente ha estado en tres edificios este mes. ¿Cuántas horas en cada uno? 🧹\nCon Fíchalo ficha al llegar a cada centro y ves sus horas ya sumadas, centro por centro.\n\nGuárdalo para el cierre de mes 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #limpieza #empresadelimpieza",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "192_chat_peluqueria-me-das-el-24",
    "fecha": "2026-12-29T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "\"¿Me das el 31 libre?\" Y ya te lo han pedido dos más 🥂\nCon Fíchalo cada una pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién trabaja el 31 en tu pelu? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #salondebelleza",
-   "reprogramado_de": "2026-12-10T14:40"
+   "reprogramado_de": "2026-12-10T14:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "224_monigotes_veterinaria-quien-ha-llegado",
    "fecha": "2026-12-29T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "9:02, la primera consulta esperando. ¿Ha llegado la auxiliar? 🐶\nCon Fíchalo ves desde el móvil quién ha fichado y quién está trabajando.\n\n¿A qué hora abre tu clínica? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #veterinaria #clinicaveterinaria"
+   "copy": "9:02, la primera consulta esperando. ¿Ha llegado la auxiliar? 🐶\nCon Fíchalo ves desde el móvil quién ha fichado y quién está trabajando.\n\n¿A qué hora abre tu clínica? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #veterinaria #clinicaveterinaria",
+   "permalink": "https://www.instagram.com/reel/DhiykiDBrPq/",
+   "ig_media_id": "18110822162421295",
+   "publicado_en": "2026-12-29T20:07"
   },
   {
    "id": "256_voz_ley-se-acaba-2026-guarda-las-horas",
