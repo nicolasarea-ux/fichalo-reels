@@ -1801,26 +1801,31 @@
   {
    "id": "175_monigotes_bar-llevo-12-extra",
    "fecha": "2026-12-30T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Él dice 12 horas extra. Tú apuntaste 6. ¿Quién tiene razón? 🍻\nCon Fíchalo cada camarero ficha entrada y salida y las horas extra salen solas, sin discusiones.\n\n¿Te ha pasado este mes? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
-   "reprogramado_de": "2026-12-24T17:40"
+   "reprogramado_de": "2026-12-24T17:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "228_voz_restaurante-nochevieja-tres-quieren-librar",
    "fecha": "2026-12-30T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "Nochevieja: tres camareros, el mismo día libre 🥂\nCon Fíchalo cada uno pide sus días desde el móvil y tú ves quién lo pidió primero y lo apruebas.\n\n¿Quién libra en tu restaurante el 31? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #restaurantes",
-   "reprogramado_de": "2026-12-21T20:40"
+   "reprogramado_de": "2026-12-21T20:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "231_chat_bar-ha-cerrado-alguien",
    "fecha": "2026-12-30T14:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "chat",
    "copy": "00:40: \"¿Ha cerrado alguien el bar?\" 🍺\nCon Fíchalo cada camarero ficha la salida desde el móvil y tú ves quién cerró y a qué hora.\n\n¿Quién cierra en tu bar? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
-   "reprogramado_de": "2026-12-26T14:40"
+   "reprogramado_de": "2026-12-26T14:40",
+   "permalink": "https://www.instagram.com/reel/Dhk8fGRKk4s/",
+   "ig_media_id": "18107749406442526",
+   "publicado_en": "2026-12-30T16:12"
   },
   {
    "id": "234_monigotes_gimnasio-cuantas-extra-llevo",
