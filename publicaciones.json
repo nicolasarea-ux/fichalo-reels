@@ -1859,25 +1859,30 @@
   {
    "id": "226_voz_dental-paciente-en-la-puerta",
    "fecha": "2026-12-31T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "9:05 y el paciente de las 9:00 esperando en la puerta 🦷\nCon Fíchalo ves desde tu móvil quién ha fichado ya y quién no, en tiempo real.\n\n¿Quién abre en tu clínica? Etiquétalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #clinicadental #dentistas",
-   "reprogramado_de": "2026-12-21T12:40"
+   "reprogramado_de": "2026-12-21T12:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "259_chat_peluqueria-nochevieja-me-apuntas-la-extra",
    "fecha": "2026-12-31T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "31 de diciembre en la pelu: no se sale a la hora ni de broma 💇‍♀️\nCon Fíchalo cada una ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Hasta qué hora abrís hoy? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #peluqueras"
+   "copy": "31 de diciembre en la pelu: no se sale a la hora ni de broma 💇‍♀️\nCon Fíchalo cada una ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Hasta qué hora abrís hoy? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #peluqueria #peluqueras",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "218_monigotes_farmacia-horas-extra-guardias",
    "fecha": "2026-12-31T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
    "copy": "Las guardias de diciembre y la pregunta de siempre: \"¿cuántas extra llevo?\" 💊\nCon Fíchalo cada persona ficha desde el móvil y las horas extra salen ya sumadas.\n\n¿Quién lleva las cuentas en tu farmacia? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #farmacia #farmacias",
-   "reprogramado_de": "2026-12-21T09:40"
+   "reprogramado_de": "2026-12-21T09:40",
+   "permalink": "https://www.instagram.com/reel/DhnsQi0PY1M/",
+   "ig_media_id": "17918687892593844",
+   "publicado_en": "2026-12-31T17:48"
   },
   {
    "id": "260_voz_limpieza-uno-de-enero-quien-limpia-el-salon",
