@@ -1908,24 +1908,29 @@
   {
    "id": "214_voz_festivo-bar-quien-esta",
    "fecha": "2027-01-01T12:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
    "copy": "Festivo. Tu bar abre y tú no estás. ¿Quién ha venido? 🍻\nCon Fíchalo cada camarero ficha al llegar desde el móvil y tú ves quién está trabajando, estés donde estés.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
-   "reprogramado_de": "2026-12-25T12:40"
+   "reprogramado_de": "2026-12-25T12:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "261_chat_hotel-uno-de-enero-han-venido-los-de-desayunos",
    "fecha": "2027-01-01T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
-   "copy": "Día 1, desayunos a las 8 y el comedor vacío ☕\nCon Fíchalo ves desde el móvil quién ha fichado ya.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #hoteles"
+   "copy": "Día 1, desayunos a las 8 y el comedor vacío ☕\nCon Fíchalo ves desde el móvil quién ha fichado ya.\n\n¿Abrís hoy? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #hoteles",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "262_monigotes_pub-nochevieja-cerre-a-las-seis",
    "fecha": "2027-01-01T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Nochevieja: cada uno recuerda una hora distinta 🎉\nCon Fíchalo la salida queda fichada desde el móvil y se acaban las dos versiones.\n\n¿A qué hora cerrasteis anoche? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares"
+   "copy": "Nochevieja: cada uno recuerda una hora distinta 🎉\nCon Fíchalo la salida queda fichada desde el móvil y se acaban las dos versiones.\n\n¿A qué hora cerrasteis anoche? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hosteleria #bares",
+   "permalink": "https://www.instagram.com/reel/Dhqc4RPB8eW/",
+   "ig_media_id": "18664243255007968",
+   "publicado_en": "2027-01-01T19:31"
   },
   {
    "id": "263_voz_ley-empieza-2027-otra-libreta",
