@@ -1963,17 +1963,21 @@
   {
    "id": "243_chat_reformas-quien-esta-en-la-obra",
    "fecha": "2027-01-02T14:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "chat",
    "copy": "El cliente pregunta quién está en su obra y tú… no lo sabes 🔨\nCon Fíchalo cada uno ficha desde el móvil al llegar y ves quién está trabajando en cada obra.\n\n¿Cuántas obras lleváis a la vez? 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #reformas #construccion",
-   "reprogramado_de": "2026-12-22T14:40"
+   "reprogramado_de": "2026-12-22T14:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "264_monigotes_gimnasio-enero-lleno-refuerzo",
    "fecha": "2027-01-02T17:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "monigotes",
-   "copy": "Enero: el gimnasio a reventar y tú contando monitores 🏋️\nCon Fíchalo ves desde el móvil quién está trabajando ahora mismo.\n\nEtiqueta a quien ya ha vuelto al gimnasio 💪\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gimnasio #fitness"
+   "copy": "Enero: el gimnasio a reventar y tú contando monitores 🏋️\nCon Fíchalo ves desde el móvil quién está trabajando ahora mismo.\n\nEtiqueta a quien ya ha vuelto al gimnasio 💪\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #gimnasio #fitness",
+   "permalink": "https://www.instagram.com/reel/DhtDti_BErp/",
+   "ig_media_id": "18158230219548600",
+   "publicado_en": "2027-01-02T19:49"
   },
   {
    "id": "265_voz_tienda-deportes-escaparate-reyes-me-quede-hasta-las-diez",
