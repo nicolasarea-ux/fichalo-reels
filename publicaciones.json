@@ -1943,18 +1943,22 @@
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
    "fecha": "2027-01-02T09:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "monigotes",
    "copy": "Siete de la mañana, fin del turno de noche… y se va sin fichar 🏨\nCon Fíchalo le llega un aviso si se olvida de fichar y tú tienes sus horas completas.\n\nEtiqueta a quien hace las noches 🌙\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #hoteles #hosteleria",
-   "reprogramado_de": "2026-12-25T17:40"
+   "reprogramado_de": "2026-12-25T17:40",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "227_voz_taller-cliente-espera-coche",
    "fecha": "2027-01-02T12:40",
-   "estado": "pendiente",
+   "estado": "publicado",
    "formato": "voz",
    "copy": "8:10 y un cliente con el coche en la puerta del taller 🔧\nCon Fíchalo cada mecánico ficha al llegar y tú ves quién está trabajando sin llamar a nadie.\n\n¿Te ha pasado alguna vez? Cuéntalo 👇\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #tallermecanico #talleres",
-   "reprogramado_de": "2026-12-22T12:40"
+   "reprogramado_de": "2026-12-22T12:40",
+   "permalink": "https://www.instagram.com/reel/DhsbaJEu23S/",
+   "ig_media_id": "18062184392578798",
+   "publicado_en": "2027-01-02T13:57"
   },
   {
    "id": "243_chat_reformas-quien-esta-en-la-obra",
