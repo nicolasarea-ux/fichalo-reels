@@ -1935,9 +1935,10 @@
   {
    "id": "263_voz_ley-empieza-2027-otra-libreta",
    "fecha": "2027-01-01T20:40",
-   "estado": "pendiente",
+   "estado": "saltado",
    "formato": "voz",
-   "copy": "Año nuevo, ¿libreta nueva? 📓\nEl registro de jornada es obligatorio y hay que guardarlo 4 años: con Fíchalo queda guardado y sale en PDF o Excel.\n\nGuárdalo para cuando te lo pidan 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #registrodejornada #pymes"
+   "copy": "Año nuevo, ¿libreta nueva? 📓\nEl registro de jornada es obligatorio y hay que guardarlo 4 años: con Fíchalo queda guardado y sale en PDF o Excel.\n\nGuárdalo para cuando te lo pidan 📌\nLink en bio!!!\n\n#fichaje #fichajedigital #fichalo #empresa #registrodejornada #pymes",
+   "nota": "más de 3 h de retraso; la rutina lo reprograma"
   },
   {
    "id": "221_monigotes_hotel-recepcion-noche-olvido",
